@@ -1,9 +1,11 @@
 from bitstring import BitArray
 
-from input_modules.base_class import PageIterator, SARFormat
+from input_modules.base_class import PageIterator, SARFormat, GAL_BAND
 
 
 SYNC = b'$@'
+SBF_HEADER_BYTES = 8
+GAL_RAW_INAV = 4023
 
 TIME_STAMP = slice(8, 14)
 SVID = 14
@@ -24,7 +26,7 @@ signal_type = {
     19: 'GAL_E6BC',
     20: 'GAL_E5a',
     21: 'GAL_E5b',
-    22: 'GAL_E4_AltBOC'
+    22: 'GAL_E5'
 }
 
 CRC16_XMODEM_TABLE = [
@@ -83,7 +85,7 @@ def parse_header(header):
     id = int.from_bytes(header[4:6], "little")
     length = int.from_bytes(header[6:8], "little")
 
-    block_num = id & 0xdfff
+    block_num = id & 0x1fff
     rev_num = id >> 13
 
     return crc, id, length, block_num, rev_num
@@ -166,18 +168,18 @@ class SBF(PageIterator):
 
         sar_format = None
 
-        while header := self.file.read(8):
+        while header := self.file.read(SBF_HEADER_BYTES):
             if header[:2] == SYNC:
                 # Possible block header detected
                 crc, block_id, length, block_num, rev_num = parse_header(header)
 
-                if length % 4 != 0:
+                if length < SBF_HEADER_BYTES or length % 4 != 0:
                     # Not a block, advance one byte
                     self.file_pos += 1
                     self.file.seek(self.file_pos)
                     continue
 
-                block = header + self.file.read(length - 8)
+                block = header + self.file.read(length - SBF_HEADER_BYTES)
                 calculated_crc = crc_calculation(block[4:])
 
                 if calculated_crc != crc:
@@ -186,15 +188,20 @@ class SBF(PageIterator):
                     self.file.seek(self.file_pos)
                     continue
 
-                if block_id == 4023:
+                if block_num == GAL_RAW_INAV:
                     # We have a block and its a gal raw nav block
                     tow, wn_c, svid, crc_passed, band, nav_bits_hex = parse_GALRawINAV(block)
+
+                    if band == 'GAL_L1BC':
+                        band = GAL_BAND.E1B
+                    elif band == 'GAL_E5b':
+                        band = GAL_BAND.E5b
 
                     if self.use_satellites_list and svid not in self.use_satellites_list:
                         self.file_pos = self.file.tell()
                         continue
 
-                    if crc_passed and band == 'GAL_L1BC' and tow != 'DNU' and wn_c != 'DNU':
+                    if tow != 'DNU' and wn_c != 'DNU' and band == GAL_BAND.E1B and crc_passed:
                         tow = tow // 1000 - 2
                         nav_bits = BitArray(hex="".join(nav_bits_hex))[:234]
                         nav_bits.insert('0b000000', 114)

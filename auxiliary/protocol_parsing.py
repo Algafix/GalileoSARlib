@@ -2,15 +2,18 @@ import json
 import traceback
 from copy import deepcopy
 from enum import Enum
+from pathlib import Path
 from bitstring import BitArray
-from aux.mod_baudot_code import MOD_BAUDOT_CODE
-from aux.json_templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
+from auxiliary.mod_baudot_code import MOD_BAUDOT_CODE
+from auxiliary.json_templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
 
-with open('./aux/ITU_MID.json', 'r') as itu_mid_file:
+TABLES_DIR = Path(__file__).resolve().parent
+
+with open(TABLES_DIR / 'ITU_MID.json', 'r') as itu_mid_file:
     # https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/mid.aspx
     ITU_MID = json.load(itu_mid_file)
 
-with open('./aux/TAC_models.json', 'r') as tac_models_file:
+with open(TABLES_DIR / 'TAC_models.json', 'r') as tac_models_file:
     # https://406registration.com/approved-tac
     TAC_MODELS = json.load(tac_models_file)
 
@@ -72,6 +75,19 @@ def convert_baudot(bits: BitArray):
     msg_baudot = ''.join(msg_baudot_list)
     return msg_baudot
 
+def parse_coarse_position(position_bits: BitArray, hemispheres: dict):
+    """
+    C/S T.001 A3.3.7: one hemisphere bit followed by the degrees in 1/2 degree increments.
+    The default value, hemisphere 0 and all the degree bits to 1, means that there is no position.
+    """
+    hemisphere = position_bits[0]
+    degrees_bits = position_bits[1:]
+    if not hemisphere and degrees_bits.all(True):
+        value = 'No position'
+    else:
+        value = f"{hemispheres[hemisphere]} {degrees_bits.uint / 2}"
+    return value, f"{int(hemisphere)} {degrees_bits.bin}"
+
 def parse_RLS_location_protocol(beacon_id: BitArray):
     rls_loc_dict = deepcopy(RLS_LOCATION_PROTOCOL)
 
@@ -88,7 +104,7 @@ def parse_RLS_location_protocol(beacon_id: BitArray):
         beacon_type_str = BEACON_TYPE_lt[beacon_type_bin]
         truncated_cs_rls_tac = beacon_id[17:27]
         prod_serial_number = beacon_id[27:41]
-        full_tac = f"{TAC_PREFIX_lt[beacon_type_str]}{truncated_cs_rls_tac.uint}"
+        full_tac = f"{TAC_PREFIX_lt[beacon_type_str]}{truncated_cs_rls_tac.uint:03d}"
 
         rls_loc_dict['beacon_type']['value'] = beacon_type_str
         rls_loc_dict['beacon_type']['raw_value'] = beacon_type_bin
@@ -110,14 +126,8 @@ def parse_RLS_location_protocol(beacon_id: BitArray):
             rls_loc_dict['tac_subblock']['last_rev_date']['value'] = 'unknown'
             rls_loc_dict['tac_subblock']['navigation']['value'] = 'unknown'
 
-    lat = beacon_id[41]
-    lat_degrees = beacon_id[42:50] 
-    lon = beacon_id[50]
-    lon_degrees = beacon_id[51:]
-    rls_loc_dict['lat']['value'] = f"{LAT[lat]} {lat_degrees.uint}"
-    rls_loc_dict['lat']['raw_value'] = f"{int(lat)} {lat_degrees.bin}"
-    rls_loc_dict['lon']['value'] = f"{LON[lon]} {lon_degrees.uint}"
-    rls_loc_dict['lon']['raw_value'] = f"{int(lon)} {lon_degrees.bin}"
+    rls_loc_dict['lat']['value'], rls_loc_dict['lat']['raw_value'] = parse_coarse_position(beacon_id[41:50], LAT)
+    rls_loc_dict['lon']['value'], rls_loc_dict['lon']['raw_value'] = parse_coarse_position(beacon_id[50:], LON)
 
     return rls_loc_dict
 

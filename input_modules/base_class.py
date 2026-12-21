@@ -1,6 +1,11 @@
+from enum import Enum
 from bitstring import BitArray
 
-from aux.aux_classes import RLM, GST
+from auxiliary.aux_classes import RLM, GST
+
+class GAL_BAND(str, Enum):
+    E1B = 'E1-B'
+    E5b = 'E5b-I'
 
 class SARFormat:
 

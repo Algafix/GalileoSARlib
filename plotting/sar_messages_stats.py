@@ -14,7 +14,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 from bitstring import BitArray
-from aux.protocol_parsing import convert_baudot
+from auxiliary.protocol_parsing import convert_baudot
 
 
 FILENAME = "./raw_data/sept100.json"

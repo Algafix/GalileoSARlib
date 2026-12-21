@@ -24,6 +24,7 @@ for sar_message in all_sar_json:
             rls_beacon_types[beacon_type] = {}
         if country_code not in rls_beacon_types[beacon_type]:
             rls_beacon_types[beacon_type][country_code] = 0
+        if country_code not in rls_location_prot_by_country_code:
             rls_location_prot_by_country_code[country_code] = 0
         rls_beacon_types[beacon_type][country_code] += 1
         rls_location_prot_by_country_code[country_code] += 1

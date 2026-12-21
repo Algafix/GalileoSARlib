@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta
 from bitstring import BitArray
 
-from aux.EWM_aux import *
+from auxiliary.EWM_aux import *
 
 class EWM:
 

@@ -30,7 +30,20 @@ BASE_SAR_MESSAGE = {
     'rlm_params': {
         'name': 'SRL Parameters',
     },
+    'parity': {
+        'name': 'Parity',
+    },
     'beacon_id_parsing_subblock': None,
+}
+
+BASE_EWSS_MESSAGE = {
+    'metadata' : {},
+    'message_code': {
+        'name': 'Message Code',
+    },
+    'ewss_data': {
+        'name': 'EWSS Data',
+    },
 }
 
 BASE_BEACON_ID = {
