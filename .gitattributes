@@ -1,0 +1,4 @@
+# Data files stored with Git LFS
+ENC25_DATA/*.json filter=lfs diff=lfs merge=lfs -text
+ENC25_DATA/JSON/*.json filter=lfs diff=lfs merge=lfs -text
+ENC25_DATA/SBF/*.sbf filter=lfs diff=lfs merge=lfs -text

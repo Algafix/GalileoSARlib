@@ -1,20 +1,24 @@
-import json
-import numpy as np
+#
+# RLS Location Protocol messages by beacon type and registration country
+###########################################################################
+import sys
+
 import matplotlib.pyplot as plt
 
-FILENAME = "./raw_data/sept100.json"
-#FILENAME = "./ENC25_DATA/ENC25_sar_3_months.json"
+from auxiliar_plot import is_strange, load_messages, nested_pie_colors, parse_input_file, reception_period
 
-with open(FILENAME, 'r') as fd:
-    all_sar_json = json.load(fd)
+THRESHOLD = 5  # percent, smaller wedges are not labelled
+
+in_file = parse_input_file("RLS Location Protocol messages by beacon type and registration country")
+sar_messages, _ = load_messages(in_file)
 
 rls_beacon_types = {}
 rls_location_prot_by_country_code = {}
 
 
-for sar_message in all_sar_json:
+for sar_message in sar_messages:
 
-    if sar_message['message_code']['value'] == "SPARE":
+    if is_strange(sar_message):
         continue
 
     if sar_message['beacon_id_parsing_subblock']['protocol_code']['value'] == 'RLS Location Protocol':
@@ -29,11 +33,16 @@ for sar_message in all_sar_json:
         rls_beacon_types[beacon_type][country_code] += 1
         rls_location_prot_by_country_code[country_code] += 1
 
+if not rls_location_prot_by_country_code:
+    sys.exit("There are no RLS Location Protocol messages")
+
+period = reception_period(sar_messages)
+
 ################################
 ################################
 
 plt.figure()
-plt.title(f"RLS Location Protocol messages received by beacon type")
+plt.title(f"RLS Location Protocol messages received by beacon type\n{period}")
 plt.pie(
     [sum(countries.values()) for countries in rls_beacon_types.values()], 
     labels=rls_beacon_types.keys(), 
@@ -46,17 +55,16 @@ plt.tight_layout()
 
 sorted_items = sorted(rls_location_prot_by_country_code.items(), key=lambda item: item[1], reverse=True)
 labels, sizes = zip(*sorted_items)
-threshold = 5  # percent
 total = sum(sizes)
 filtered_labels = [
-    label if (value / total * 100) > threshold else ''
+    label if (value / total * 100) >= THRESHOLD else ''
     for label, value in zip(labels, sizes)
 ]
 def autopct_format(pct):
-    return f'{pct:.1f}%' if pct >= threshold else ''
+    return f'{pct:.1f}%' if pct >= THRESHOLD else ''
 
 plt.figure()
-plt.title(f"RLS Location Protocol messages received by registration country")
+plt.title(f"RLS Location Protocol messages received by registration country\n{period}")
 plt.pie(
     sizes, 
     labels=filtered_labels,
@@ -68,11 +76,9 @@ plt.pie(
 ################################
 
 plt.figure()
-plt.title(f"RLS Location Protocol messages received by beacon type and country")
+plt.title(f"RLS Location Protocol messages received by beacon type and country\n{period}")
 
-cmap = plt.colormaps["tab20c"]  # 4 variation per colour
-outer_colors = cmap([1,4,8])
-inner_colors = cmap([2,5,9,10,11])
+outer_colors, inner_colors = nested_pie_colors([len(countries) for countries in rls_beacon_types.values()])
 size = 0.3
 
 total_rls_beacon_types = [sum(countries.values()) for countries in rls_beacon_types.values()]
@@ -80,6 +86,7 @@ total_rls_beacon_types = [sum(countries.values()) for countries in rls_beacon_ty
 plt.pie(
     total_rls_beacon_types,
     labels=rls_beacon_types.keys(),
+    colors=outer_colors,
     radius=1,
     autopct='%1.1f%%',
     pctdistance=0.85,
@@ -90,7 +97,7 @@ plt.pie(
 values = [value for countries in rls_beacon_types.values() for value in countries.values()]
 labels = [country for countries in rls_beacon_types.values() for country in countries.keys()]
 total = sum(values)
-filtered_labels = [label if value/total > .05 else '' for value, label in zip(values, labels)]
+filtered_labels = [label if value / total * 100 >= THRESHOLD else '' for value, label in zip(values, labels)]
 
 plt.pie(
     values,

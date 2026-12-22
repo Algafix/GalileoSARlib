@@ -1,14 +1,11 @@
-import sys
-sys.path.insert(0, '.')
+#
+# Summary of the SAR messages whose Beacon ID protocol is unknown,
+# the <name>_unknown_protocols.json file created by extract_sar_ewss.py -u
+###########################################################################
+from auxiliar_plot import ROOT, is_ewss, parse_input_file, read_json
 
-import json
-
-import numpy as np
-import matplotlib.pyplot as plt
-
-from bitstring import BitArray
-
-FILENAME = "./ENC25_DATA/ENC25_unknown_protocols.json"
+in_file = parse_input_file("Summary of the SAR messages with an unknown Beacon ID protocol",
+                           default=ROOT / 'ENC25_DATA' / 'ENC25_unknown_protocols.json', epilog=None)
 
 undefined_rls_dict = {
     "SHORT_RLM": {
@@ -23,8 +20,10 @@ undefined_rls_dict = {
     }
 }
 
-with open(FILENAME, 'r') as fd:
-    all_long_json = json.load(fd)
+all_messages = read_json(in_file)
+# The older extract_sar.py also saved the EWSS messages in this file
+all_long_json = [message for message in all_messages if not is_ewss(message)]
+print(f"{len(all_messages) - len(all_long_json)} EWSS messages ignored")
 
 for sar_message in all_long_json:
 

@@ -1,26 +1,23 @@
+#
+# Print the test messages with a Beacon ID starting with AAAAA, which is not a Cospas-Sarsat protocol
+###########################################################################
 import sys
-sys.path.insert(0, '.')
-
-import json
-
-import numpy as np
-import matplotlib.pyplot as plt
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from bitstring import BitArray
 from auxiliary.protocol_parsing import convert_baudot
-
-FILENAME = "./ENC25_DATA/ENC25_sar_3_months.json"
+from auxiliar_plot import is_strange, load_messages, parse_input_file
 
 msg_beaconid = {}
 msg_tows = []
 msg_code = {"Test Service": [], "Ack Service": [], 'Spare': []}
 
-with open(FILENAME, 'r') as fd:
-    all_sar_json = json.load(fd)
+in_file = parse_input_file("Print the SAR messages with a Beacon ID starting with AAAAA")
+sar_messages, _ = load_messages(in_file)
 
-
-for sar_message in all_sar_json:
-    if sar_message['beacon_id']['raw_value'][:5] == 'aaaaa':
+for sar_message in sar_messages:
+    if is_strange(sar_message):
 
         msg_tows.append(sar_message["metadata"]["tow"])
 

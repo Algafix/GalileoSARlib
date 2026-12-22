@@ -144,3 +144,20 @@ Example console output of SAR messages:
                 Orbitography Beacon ID: GAL-EU5 (101011111000101001011000110000111100000001)
                 Four Zeros: 0000
 ```
+
+Plotting
+---
+
+The scripts in `plotting/` take the output of `extract_sar_ewss.py` as argument, either one of the two files or the name without the `_sar.json`/`_ewss.json` ending, and load both the SAR and the EWSS messages. The older files with SAR and EWSS messages together (`raw_data/`, `ENC25_DATA/`) can also be used.
+
+```[shell]
+python3 plotting/sar_messages_stats.py sept335_inav
+python3 plotting/offset_analysis.py raw_data/sept100.json
+```
+
+* `offset_analysis.py`: transmission time of the messages in the SAR/EWSS field, for all the messages and by type of message.
+* `sar_messages_stats.py`: usage of the SAR/EWSS field by RLM type and service, and protocols of the SAR messages.
+* `orbitography_analysis.py`: Orbitography Protocol messages by satellite and reference beacon.
+* `rls_loc_prot_analysis.py`: RLS Location Protocol messages by beacon type and registration country.
+* `strange_message_analysis.py`: prints the test messages with a Beacon ID starting with `AAAAA`.
+* `undefined_rls_analysis.py`: summary of the `<name>_unknown_protocols.json` file created with `extract_sar_ewss.py -u`.
