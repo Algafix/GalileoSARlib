@@ -285,14 +285,6 @@ class CountryRegion(EWMEnum):
     INTERNATIONAL_ORGANISATIONS = ('111110110', 'International Organisations')
     RESERVED = ('111111111', 'Reserved')
     
-class ProviderId(EWMEnum):
-
-    TBC = ('TBC', 'TBC')
-    
-    @classmethod
-    def _missing_(cls, value):
-        return cls.TBC
-        
 class Hazard(EWMEnum):
     NOT_USED = ('0000000', 'Not used')
     # CBRNE hazards
@@ -438,10 +430,10 @@ class HazardDuration(EWMEnum):
     
 class LibrarySelection(EWMEnum):
     INTERNATIONAL = ('0', 'International library')
-    NATIONAL = ('1', 'Country/region guidance library')
+    NATIONAL = ('1', 'Country/region library')
 
 class InternationalLibraryA(EWMEnum):
-    IC_A01 = ('00000', "[empty]")
+    IC_A01 = ('00000', "reserved")
     IC_A02 = ('00001', "You are in the danger zone, leave the area immediately. Listen to radio or media for directions and information.")
     IC_A03 = ('00010', "You are in the danger zone, leave the area immediately and reach the evacuation point indicated by the area plotted in yellow. Listen to radio or media for directions and information.")
     IC_A04 = ('00011', "Seek shelter in a building immediately. Stay under cover and stay informed.")
@@ -475,7 +467,7 @@ class InternationalLibraryA(EWMEnum):
     IC_A32 = ('11111', "Conditions have improved and are no longer expected to meet alert criteria.")
 
 class InternationalLibraryB(EWMEnum):
-    IC_B01 = ('00000', "[empty]")
+    IC_B01 = ('00000', "reserved")
     IC_B02 = ('00001', "Check with the weather services and local authorities for additional information.")
     IC_B03 = ('00010', "Find out the location of the information points set up by the authorities on official channels (radio, internet, TV, social networks...).")
     IC_B04 = ('00011', "Sensitive or vulnerable people should not go out unless they must.")
@@ -508,3 +500,202 @@ class InternationalLibraryB(EWMEnum):
     IC_B31 = ('11110', "reserved")
     IC_B32 = ('11111', "This replaces the warning previously in effect for this area.")
 
+class InternationalLibraryC(EWMEnum):
+    # Instructions for the secondary ellipse
+    IC_C01 = ('00000', "reserved")
+    IC_C02 = ('00001', "Prepare for evacuation. Take only the essentials with you, especially ID cards, passport, credit cards and cash. Evacuate only after the instruction of the emergency authorities.")
+    IC_C03 = ('00010', "Prepare emergency food and relief material: Check and restock your equipment and supplies of water, food, medicine, cash and batteries.")
+    IC_C04 = ('00011', "Be prepared to protect yourself and your property. Flooding of properties and transport networks is expected. Disruption to power, communications and water supplies are possible. Evacuation may be required. Dangerous driving conditions due to reduced visibility and aquaplaning.")
+    IC_C05 = ('00100', "Have iodine tablets ready. DO NOT take the iodine tablets now. If this becomes necessary, we will inform you in good time.")
+    IC_C06 = ('00101', "Keep your smartphone charged to be able to receive further instructions and information")
+    IC_C07 = ('00110', "Avoid using lifts.")
+    IC_C08 = ('00111', "Avoid the danger area.")
+    IC_C09 = ('01000', "Avoid driving.")
+    IC_C10 = ('01001', "Rescue operation under process by security forces and emergency services. Avoid moving to facilitate security and emergency actions.")
+    IC_C11 = ('01010', "Check with the weather services and local authorities for additional information.")
+    IC_C12 = ('01011', "Find out the location of the information points set up by the authorities on official channels (radio, internet, TV, social networks...).")
+    IC_C13 = ('01100', "Sensitive or vulnerable people should not go out unless they must.")
+    IC_C14 = ('01101', "Protect the most vulnerable and hear from your loved ones. Be aware of their special needs and support, as required. If you notice distressed or vulnerable persons, contact the emergency services. Provide first aid if necessary but do not put yourself in any danger.")
+    IC_C15 = ('01110', "Pay attention to announcements made by the police, fire brigade and by officials.")
+    IC_C16 = ('01111', "Stay aware, keep listening to official instructions broadcast on the radio, television, websites and social networks pages.")
+    IC_C17 = ('10000', "Only make phone calls in serious emergencies to avoid overloading the mobile network.")
+    IC_C31 = ('11110', "This is only a test. You do not have to take any action or to adopt any particular sheltering behaviour.")
+    IC_C32 = ('11111', "Conditions have improved and are no longer expected to meet alert criteria.")
+    RESERVED = ('reserved', "reserved")
+
+class SpecificSettings(EWMEnum):
+    REFINED_ELLIPSE = ('00', 'Improved resolution of main ellipse')
+    HAZARD_CENTRE = ('01', 'Position of the centre of the hazard')
+    SECONDARY_ELLIPSE = ('10', 'Secondary ellipse definition')
+    HAZARD_DETAILS = ('11', 'Quantitative and detailed information related to the hazard')
+
+######################################################################
+# Details of the hazard (CAMF B4). First list the detail values, then 
+# link with the names and the number of bits in the CAMF B4 field. Then
+# the order of the details for each hazard.
+
+D1_MAGNITUDE = ('1.0-1.9 Micro', '2.0-2.9 Minor', '3.0-3.9 Minor', '4.0-4.9 Light', '5.0-5.9 Moderate', '6.0-6.9 Strong', '7.0-7.9 Major', '8.0-8.9 Great', '9.0 and greater Great')
+D2_SEISMIC_COEFFICIENT = ('2', '3', '4', '5 weak', '5 strong', '6 weak', '6 strong', '7')
+D3_EPICENTRE_AZIMUTH = tuple(i * 22.5 for i in range(16))
+D4_EPICENTRE_DISTANCE = (0.25, 0.5, 0.75, 1, 2, 3, 5, 10, 20, 30, 40, 50, 70, 100, 150, 200)
+D5_WAVE_HEIGHT = ('H <= 0.5', '0.5 < H <= 1.0', '1.0 < H <= 1.5', '1.5 < H <= 2.0', '2.0 < H <= 3.0', '3.0 < H <= 5.0', '5.0 < H <= 10.0', 'H > 10.0')
+D6_TEMPERATURE = ('T <= -30', '-30 < T <= -25', '-25 < T <= -20', '-20 < T <= -15', '-15 < T <= -10', '-10 < T <= -5', '-5 < T <= 0', '0 < T <= 5', '5 < T <= 10', '10 < T <= 15', '15 < T <= 20', '20 < T <= 25', '25 < T <= 30', '30 < T <= 35', '35 < T <= 45', 'T > 45')
+D7_HURRICANE = ('Category 1/5', 'Category 2/5', 'Category 3/5', 'Category 4/5', 'Category 5/5')
+D8_WIND_SPEED = (
+    'Beaufort 0. 0 km/h < v < 1 km/h - Calm', 'Beaufort 1. 1 km/h < v < 5 km/h - Light Air', 'Beaufort 2. 6 km/h < v < 11 km/h - Light Breeze',
+    'Beaufort 3. 12 km/h < v < 19 km/h - Gentle Breeze', 'Beaufort 4. 20 km/h < v < 30 km/h - Moderate Breeze', 'Beaufort 5. 31 km/h < v < 39 km/h - Fresh Breeze',
+    'Beaufort 6. 40 km/h < v < 50 km/h - Strong Breeze', 'Beaufort 7. 51 km/h < v < 61 km/h - Near Gale', 'Beaufort 8. 62 km/h < v < 74 km/h - Gale',
+    'Beaufort 9. 75 km/h < v < 88 km/h - Strong Gale', 'Beaufort 10. 89 km/h < v < 102 km/h - Storm', 'Beaufort 11. 103 km/h < v < 117 km/h - Violent Storm',
+    'Beaufort 12. v > 118 km/h - Hurricane')
+D9_RAINFALL = ('p <= 2.5', '2.5 < p <= 7.5', '7.5 < p <= 10', '10 < p <= 20', '20 < p <= 30', '30 < p <= 50', '50 < p <= 80', '80 < p')
+D10_DAMAGE = (
+    'Category 1 - Very dangerous winds will produce some damage. Scale 1 and Intensity 1', 'Category 2 - Extremely dangerous winds will cause extensive damage. Scale 1 and Intensity 2',
+    'Category 3 - Devastating damage will occur. Scale 1 and Intensity 3', 'Category 4 - Catastrophic damage will occur. Scale 2 and Intensity 1',
+    'Category 5 - Catastrophic damage will occur. Scale 2 and Intensity 2', 'Category 5 - Catastrophic damage will occur. Scale 3 and Intensity 3')
+D11_TORNADO_PROBABILITY = ('Non-Threatening', 'Very Low', 'Low', 'Moderate', 'High', 'Extreme')
+D12_HAIL = (
+    'H0 Hard hail. Typical hail diameter of 5 mm', 'H1 Potentially damaging. Typical hail diameter of 5-15 mm', 'H2 Significant. Typical hail diameter of 10-20 mm',
+    'H3 Severe. Typical hail diameter of 20-30 mm', 'H4 Severe. Typical hail diameter of 25-40 mm', 'H5 Destructive. Typical hail diameter of 30-50 mm',
+    'H6 Destructive. Typical hail diameter of 40-60 mm', 'H7 Destructive. Typical hail diameter of 50-75 mm', 'H8 Destructive. Typical hail diameter of 60-90 mm',
+    'H9 Super Hailstorms. Typical hail diameter of 75-100 mm', 'H10 Super Hailstorms. Typical hail diameter > 100 mm')
+D13_VISIBILITY = (
+    'Dense fog: visibility < 20 m', 'Thick fog: 20 m < visibility < 200 m', 'Moderate fog: 200 m < visibility < 500 m', 'Light fog: 500 m < visibility < 1000 m',
+    'Thin fog: 1 km < visibility < 2 km', 'Haze: 2 km < visibility < 4 km', 'Light haze: 4 km < visibility < 10 km', 'Clear: 10 km < visibility < 20 km',
+    'Very clear: 20 km < visibility < 50 km', 'Exceptionally clear: visibility > 50 km')
+D14_SNOW_DEPTH = tuple(f'{i * 20} < daily snow depth <= {(i + 1) * 20}' for i in range(30)) + ('daily snow depth > 600',)
+D15_FLOOD = ('Minor Flooding', 'Moderate Flooding', 'Major Flooding', 'Record Flooding')
+D16_LIGHTNING = (
+    'LAL 1 - No thunderstorms', 'LAL 2 - Isolated thunderstorms', 'LAL 3 - Widely scattered thunderstorms', 'LAL 4 - Scattered thunderstorms',
+    'LAL 5 - Numerous thunderstorms', 'LAL 6 - Dry lightning')
+D17_FOG = ('Level 1 of 5: Slight fog or Mist', 'Level 2 of 5: Slight fog', 'Level 3 of 5: Moderate fog', 'Level 4 of 5: Moderate fog', 'Level 5 of 5: Thick fog')
+D18_DROUGHT = ('D1 - Moderate Drought', 'D2 - Severe Drought', 'D3 - Extreme Drought', 'D4 - Exceptional Drought')
+D19_AVALANCHE = ('1 - Low', '2 - Moderate', '3 - Considerable', '4 - High', '5 - Very high')
+D20_ASH_FALL = ('Less than 1 mm ash thickness', '1-5 mm ash thickness', '5-100 mm ash thickness', '100-300 mm ash thickness', '> 300 mm ash thickness')
+D21_GEOMAGNETIC = ('G1 - Minor', 'G2 - Moderate', 'G3 - Strong', 'G4 - Severe', 'G5 - Extreme')
+D22_TERRORISM = ('Very low threat level', 'Low threat level', 'Medium threat level', 'High threat level', 'Critical threat level')
+D23_FIRE = ('Danger level 1/5 (low or none danger)', 'Danger level 2/5 (moderate danger)', 'Danger level 3/5 (considerable danger)', 'Danger level 4/5 (high danger)', 'Danger level 5/5 (very high danger)')
+D24_WATER = ('Excellent water quality', 'Good water quality', 'Poor water quality', 'Very poor water quality', 'Suitable for drinking purposes', 'Unsuitable for drinking purpose')
+D25_UV_INDEX = (
+    'Index 0 - 2 Low', 'Index 3/11 Moderate', 'Index 4/11 Moderate', 'Index 5/11 High', 'Index 6/11 High', 'Index 7/11 High', 'Index 8/11 Very high',
+    'Index 9/11 Very high', 'Index 10/11 Extreme', 'Index 11/11 Extreme')
+D26_CASES = (
+    '0-9', '10-20', '21-50', '51-70', '71-100', '101-125', '126-150', '151-175', '176-200', '201-250', '251-300', '301-350', '351-400', '401-450', '451-500',
+    '501-750', '751-1000', '> 1000', '> 2000', '> 3000', '> 5000')
+D27_NOISE = (
+    '40 < dB <= 45', '45 < dB <= 50', '50 < dB <= 60', '60 < dB <= 70', '70 < dB <= 80 (loud)', '80 < dB <= 90 (very loud)', '90 < dB <= 100 (very loud)',
+    '100 < dB <= 110 (very loud)', '110 < dB <= 120 (extremely loud)', '120 < dB <= 130 (extremely loud)', '130 < dB <= 140 (threshold of pain)', 'dB > 140 (pain)')
+D28_AIR_QUALITY = (
+    'Index value 0 - 50. Good', 'Index value 51 - 100. Moderate', 'Index 101 - 150. Unhealthy for sensitive groups', 'Index 151 - 200. Unhealthy',
+    'Index 201 - 300. Very unhealthy', 'Index 301 - 500. Hazardous')
+D29_OUTAGE = (
+    '0 < duration < 30 min', '30 min <= duration < 45 min', '45 min <= duration < 1 h', '1 h <= duration < 1h 30min', '1h 30min <= duration < 2 h',
+    '2 h <= duration < 3 h', '3 h <= duration < 4 h', '4 h <= duration < 5 h', '5 h <= duration < 10 h', '10 h <= duration < 24 h', '24 h <= duration < 2 days',
+    '2 days <= duration < 7 days', '7 days <= duration', 'Unknown')
+D30_NUCLEAR = (
+    'Unknown', 'Level 0/7. Deviation', 'Level 1/7. Anomaly', 'Level 2/7. Incident', 'Level 3/7. Serious incident', 'Level 4/7. Accident with local consequences',
+    'Level 5/7. Accident with wider consequences', 'Level 6/7. Serious accident', 'Level 7/7. Major accident')
+D31_CHEMICAL = (
+    'Explosives', 'Flammable gases', 'Flammable aerosols and aerosols', 'Oxidizing gases', 'Gases under pressure', 'Flammable liquids', 'Flammable solids',
+    'Self-reactive substance/mixture', 'Pyrophoric liquids', 'Pyrophoric solids', 'Self-heating substance/mixture', 'Water-reactive - emits flammable gases',
+    'Oxidising liquids', 'Oxidising solids', 'Organic peroxides', 'Corrosive to metals')
+D32_BIOHAZARD_LEVEL = ('Biohazard Level 1/4', 'Biohazard Level 2/4', 'Biohazard Level 3/4', 'Biohazard Level 4/4')
+D33_BIOHAZARD_TYPE = ('Biological agents', 'Biotoxins', 'Blood and blood products', 'Environmental specimens')
+D34_EXPLOSIVE = ('PE1 - Mass explosion hazard', 'PE2 - Serious projectile hazard', 'PE3 - Fire hazard and either a minor blast hazard or a minor projection hazard', 'PE4 - Fire or slight explosion hazard')
+D35_INFECTION = (
+    'Anthrax', 'Avian influenza in humans', 'Botulism', 'Brucellosis', 'Campylobacteriosis', 'Chikungunya virus disease', 'Chlamydia infections', 'Cholera', 'COVID-19',
+    'Creutzfeldt - Jakob Disease-variant (vCJD)', 'Cryptosporidiosis', 'Dengue', 'Diphtheria', 'Echinococcosis', 'Giardiasis', 'Gonorrhoea', 'Hepatitis A', 'Hepatitis B',
+    'Hepatitis C', 'HIV infection and AIDS', 'Infections with haemophilus influenza group B', 'Influenza including Influenza A(H1N1)', 'Invasive meningococcal disease',
+    'Invasive pneumococcal disease', "Legionnaries' disease", 'Leptospirosis', 'Listeriosis', 'Lyme neuroborreliosis', 'Malaria', 'Measles',
+    'Meningoccocal disease, invasive', 'Mumps', 'Pertussis', 'Plague', 'Pneumoccocal invasive diseases', 'Poliomyelitis', 'Q fever', 'Rabies', 'Rubella',
+    'Rubella, congenital', 'Salmonellosis', 'Severe Acute Respiratory Syndrome (SARS)', 'Shiga toxin /verocytotoxin -producing Escherichia coli (STEC/VTEC)',
+    'Shigellosis', 'Smallpox', 'Syphilis', 'Syphilis, congenital', 'Tetanus', 'Tick-borne encephalitis', 'Toxoplasmosis, congenital', 'Trichinellosis', 'Tuberculosis',
+    'Tularaemia', 'Typhoid and paratyphoid fevers', 'Viral haemorrhagic fevers', 'West Nile virus infection', 'Yellow fever', 'Yersinosis', 'Zika virus disease',
+    'Zika virus disease, congenital', 'Nosocomial infections', 'Antimicrobial resistance', 'unidentified infection')
+D36_TYPHOON = ('Scale 1 and Intensity 1', 'Scale 1 and Intensity 2', 'Scale 1 and Intensity 3', 'Scale 2 and Intensity 1', 'Scale 2 and Intensity 2')
+
+# Fields of the hazard details: (key, name, number of bits, table)
+_MAGNITUDE = ('magnitude', 'Magnitude on Richter Scale', 4, D1_MAGNITUDE)
+_SEISMIC_COEFFICIENT = ('seismic_coefficient', 'Seismic Coefficient', 3, D2_SEISMIC_COEFFICIENT)
+_EPICENTRE_AZIMUTH = ('epicentre_azimuth', 'Azimuth to Epicentre [deg]', 4, D3_EPICENTRE_AZIMUTH)
+_EPICENTRE_DISTANCE = ('epicentre_distance', 'Distance to Epicentre [semi-major axes]', 4, D4_EPICENTRE_DISTANCE)
+_WAVE = ('wave_height', 'Wave Height [m]', 3, D5_WAVE_HEIGHT)
+_TEMPERATURE = ('temperature', 'Temperature [C]', 4, D6_TEMPERATURE)
+_HURRICANE = ('hurricane', 'Hurricane Category', 3, D7_HURRICANE)
+_WIND = ('wind_speed', 'Wind Speed', 4, D8_WIND_SPEED)
+_RAINFALL = ('rainfall', 'Rainfall [mm/h]', 3, D9_RAINFALL)
+_DAMAGE = ('damage', 'Damage Category', 3, D10_DAMAGE)
+_TORNADO = ('tornado_probability', 'Tornado Probability', 3, D11_TORNADO_PROBABILITY)
+_HAIL = ('hail', 'Hail Scale', 4, D12_HAIL)
+_VISIBILITY = ('visibility', 'Visibility', 4, D13_VISIBILITY)
+_SNOW_DEPTH = ('snow_depth', 'Snow Depth [cm]', 5, D14_SNOW_DEPTH)
+_FLOOD = ('flood', 'Flood Severity', 2, D15_FLOOD)
+_LIGHTNING = ('lightning', 'Lightning Intensity', 3, D16_LIGHTNING)
+_FOG = ('fog', 'Fog Level', 3, D17_FOG)
+_DROUGHT = ('drought', 'Drought Level', 2, D18_DROUGHT)
+_AVALANCHE = ('avalanche', 'Avalanche Warning Level', 3, D19_AVALANCHE)
+_ASH_FALL = ('ash_fall', 'Ash Fall Amount', 3, D20_ASH_FALL)
+_GEOMAGNETIC = ('geomagnetic', 'Geomagnetic Scale', 3, D21_GEOMAGNETIC)
+_TERRORISM = ('terrorism', 'Terrorism Threat Level', 3, D22_TERRORISM)
+_FIRE = ('fire_risk', 'Fire Risk Level', 3, D23_FIRE)
+_WATER = ('water_quality', 'Water Quality', 3, D24_WATER)
+_UV_INDEX = ('uv_index', 'UV Index', 4, D25_UV_INDEX)
+_CASES = ('cases', 'Cases per 100 000 inhabitants', 5, D26_CASES)
+_NOISE = ('noise', 'Noise Range', 4, D27_NOISE)
+_AIR_QUALITY = ('air_quality', 'Air Quality Index', 3, D28_AIR_QUALITY)
+_OUTAGE = ('outage_duration', 'Outage Estimated Duration', 5, D29_OUTAGE)
+_NUCLEAR = ('nuclear_event', 'Nuclear Event Scale', 4, D30_NUCLEAR)
+_CHEMICAL = ('chemical', 'Chemical Hazard Classification', 4, D31_CHEMICAL)
+_BIOHAZARD_LEVEL = ('biohazard_level', 'Biohazard Level', 2, D32_BIOHAZARD_LEVEL)
+_BIOHAZARD_TYPE = ('biohazard_type', 'Biohazard Type', 2, D33_BIOHAZARD_TYPE)
+_EXPLOSIVE = ('explosive', 'Explosive Hazard Type', 2, D34_EXPLOSIVE)
+_INFECTION_TYPE = ('infection_type', 'Infection Type', 6, D35_INFECTION)
+_TYPHOON = ('typhoon', 'Typhoon Category', 3, D36_TYPHOON)
+
+# Fields transmitted for each hazard, in order
+HAZARD_DETAILS = {
+    Hazard.GEO_EARTHQUAKE: (_MAGNITUDE, _SEISMIC_COEFFICIENT, _EPICENTRE_AZIMUTH, _EPICENTRE_DISTANCE),
+    Hazard.GEO_TSUNAMI: (_WAVE,),
+    Hazard.GEO_TIDAL_WAVE: (_WAVE,),
+    Hazard.MET_COLD_WAVE: (_TEMPERATURE,),
+    Hazard.MET_HEAT_WAVE: (_TEMPERATURE,),
+    Hazard.MET_TROPICAL_CYCLONE_HURRICANE: (_HURRICANE, _WIND, _RAINFALL),
+    Hazard.MET_TROPICAL_CYCLONE_TYPHOON: (_TYPHOON, _WIND, _RAINFALL),
+    Hazard.MET_TORNADO: (_WIND, _RAINFALL, _TORNADO),
+    Hazard.MET_STORM_OR_THUNDERSTORM: (_WIND, _RAINFALL, _DAMAGE, _LIGHTNING),
+    Hazard.MET_HAIL: (_HAIL,),
+    Hazard.MET_RAINFALL: (_RAINFALL, _VISIBILITY),
+    Hazard.MET_SNOWFALL: (_SNOW_DEPTH, _VISIBILITY),
+    Hazard.MET_FLOOD: (_FLOOD,),
+    Hazard.MET_LIGHTNING: (_LIGHTNING,),
+    Hazard.MET_WIND_CHILL_FROST: (_WIND, _TEMPERATURE),
+    Hazard.MET_DERECHO: (_WIND, _RAINFALL, _LIGHTNING, _TORNADO),
+    Hazard.MET_FOG: (_FOG, _VISIBILITY),
+    Hazard.MET_SNOW_STORM_BLIZZARD: (_VISIBILITY, _WIND),
+    Hazard.MET_DROUGHT: (_DROUGHT,),
+    Hazard.GEO_AVALANCHE_RISK: (_AVALANCHE,),
+    Hazard.GEO_ASH_FALL: (_ASH_FALL,),
+    Hazard.GEO_WIND_WAVE_STORM_SURGE: (_WIND, _WAVE),
+    Hazard.GEO_GEOMAGNETIC_OR_SOLAR_STORM: (_GEOMAGNETIC,),
+    Hazard.SECURITY_TERRORISM: (_TERRORISM,),
+    Hazard.FIRE_FOREST_FIRE: (_FIRE,),
+    Hazard.FIRE_RISK_OF_FIRE: (_FIRE,),
+    Hazard.ENVIRONMENT_CONTAMINATED_DRINKING_WATER: (_WATER,),
+    Hazard.ENVIRONMENT_MARINE_POLLUTION: (_WATER,),
+    Hazard.ENVIRONMENT_RIVER_POLLUTION: (_WATER,),
+    Hazard.ENVIRONMENT_UV_RADIATION: (_UV_INDEX,),
+    Hazard.HEALTH_RISK_OF_INFECTION: (_CASES, _INFECTION_TYPE),
+    Hazard.HEALTH_PANDEMIC: (_CASES, _INFECTION_TYPE),
+    Hazard.ENVIRONMENT_NOISE_POLLUTION: (_NOISE,),
+    Hazard.ENVIRONMENT_AIR_POLLUTION: (_AIR_QUALITY,),
+    Hazard.INFRASTRUCTURE_GAS_SUPPLY_OUTAGE: (_OUTAGE,),
+    Hazard.INFRASTRUCTURE_OUTAGE_OF_IT_SYSTEMS: (_OUTAGE,),
+    Hazard.INFRASTRUCTURE_POWER_OUTAGE: (_OUTAGE,),
+    Hazard.INFRASTRUCTURE_EMERGENCY_NUMBER_OUTAGE: (_OUTAGE,),
+    Hazard.INFRASTRUCTURE_TELEPHONE_LINE_OUTAGE: (_OUTAGE,),
+    Hazard.CBRNE_CHEMICAL_HAZARD: (_CHEMICAL,),
+    Hazard.CBRNE_RADIOLOGICAL_HAZARD: (_NUCLEAR,),
+    Hazard.CBRNE_NUCLEAR_HAZARD: (_NUCLEAR,),
+    Hazard.CBRNE_NUCLEAR_POWER_STATION_ACCIDENT: (_NUCLEAR,),
+    Hazard.CBRNE_BIOLOGICAL_HAZARD: (_BIOHAZARD_LEVEL, _BIOHAZARD_TYPE),
+    Hazard.CBRNE_EXPLOSIVE_HAZARD: (_EXPLOSIVE,),
+}

@@ -7,6 +7,7 @@ from bitstring import BitArray
 from input_modules.input_sbf import SBF
 from input_modules.base_class import SARFormat
 from auxiliary.protocol_parsing import parse_beacon_id
+from auxiliary.ewss_parsing import parse_ewss_message
 from auxiliary.aux_classes import RLM, MESSAGE_CODES, GST
 from auxiliary.json_templates import print_sar_message, BASE_SAR_MESSAGE, BASE_EWSS_MESSAGE
 
@@ -70,6 +71,7 @@ class MessageAssembler:
         ewss_message_dict['message_code']['value'] = 'EWSS'
         ewss_message_dict['message_code']['raw_value'] = EWSS_MESSAGE_CODE
         ewss_message_dict['ewss_data']['raw_value'] = self.current_message.hex
+        ewss_message_dict.update(parse_ewss_message(self.current_message, self.start_gst.utc))
 
         return ewss_message_dict
 
@@ -98,8 +100,8 @@ class MessageAssembler:
 def parse_arguments():
     parser = argparse.ArgumentParser(description='Parse the Galileo I/NAV message for E1-B to extract the SAR return link messages and the EWSS messages.')
     parser.add_argument('in_file', nargs='?', default='24_hours.sbf')
-    parser.add_argument('out_file', nargs='?', default='sar_output.json',
-                        help="file for the SAR messages, the EWSS messages are saved in <out_file>_ewss.json (default: %(default)s)")
+    parser.add_argument('out_file', nargs='?',
+                        help="base name of the output files <out_file>_sar.json and <out_file>_ewss.json (default: in_file without its extension)")
     parser.add_argument('-s', '--skip-test', action='store_true', help="don't show the SAR Test Service messages")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('-e', '--ewss-only', action='store_true', help="extract only the EWSS messages, the SAR file is not created")
@@ -116,7 +118,7 @@ def save_json(messages: list, filename: str):
 def main():
 
     args = parse_arguments()
-    out_name = os.path.splitext(args.out_file)[0]
+    out_name = os.path.splitext(args.out_file or args.in_file)[0]
 
     assembler_by_svid = [MessageAssembler(svid) for svid in range(37)]
     sar_messages = []
@@ -149,7 +151,7 @@ def main():
         print_sar_message(message)
 
     if not args.ewss_only:
-        save_json(sar_messages, args.out_file)
+        save_json(sar_messages, f"{out_name}_sar.json")
     if args.unknown_protocols:
         save_json(unknown_protocol_sar_messages, f"{out_name}_unknown_protocols.json")
     save_json(ewss_messages, f"{out_name}_ewss.json")

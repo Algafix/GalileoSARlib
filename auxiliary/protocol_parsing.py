@@ -5,7 +5,7 @@ from enum import Enum
 from pathlib import Path
 from bitstring import BitArray
 from auxiliary.mod_baudot_code import MOD_BAUDOT_CODE
-from auxiliary.json_templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
+from auxiliary.json_templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, SGB_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
 
 TABLES_DIR = Path(__file__).resolve().parent
 
@@ -54,16 +54,53 @@ TAC_PREFIX_lt = {
     'Location Test Protocol': 'X'
 }
 
+# C/S T.018 3.7.1h
+VESSEL_ID_TYPE_lt = {
+    '000': 'No aircraft or maritime identity',
+    '001': 'Maritime MMSI and/or AIS Identity',
+    '010': 'Radio call sign',
+    '011': 'Aircraft Registration Marking (Tail Number)',
+    '100': 'Aircraft aviation 24 Bit Address',
+    '101': 'Aircraft operator and serial number',
+    '110': 'Spare',
+    '111': 'Reserved for System Testing',
+}
+
+# C/S T.018 3.7.1a: TACs reserved for reference, QMS and calibration beacons, simulators, etc.
+SYSTEM_BEACON_TACS = range(65521, 65536)
+
 LAT = {0:'N', 1:'S'}
 LON = {0:'E', 1:'W'}
 
+# C/S T.001 A1.2.3: country code 98M is used for craft associated with a parent ship (MMSI 98MIDXXXX)
+PARENT_SHIP_COUNTRY_CODES = range(980, 990)
+
 def parse_country_code(country_code_bits: BitArray):
     country_code = country_code_bits.uint
+    if country_code in PARENT_SHIP_COUNTRY_CODES:
+        return country_code, "Craft associated with a parent ship (98M)"
     try:
         country_code_name = ITU_MID[str(country_code)]
     except KeyError:
         country_code_name = "Unknown"
     return country_code, country_code_name
+
+def parse_parent_ship_mmsi(beacon_id: BitArray, trailing_digits: str):
+    """
+    For MMSI 98MIDXXXX the country code holds 98M and the beacon ID the six digits IDXXXX.
+    The country of registration is then given by the digits MID (C/S T.001 A1.2.3).
+    Returns None for any other country code.
+    """
+    country_code = beacon_id[1:11].uint
+    if country_code not in PARENT_SHIP_COUNTRY_CODES:
+        return None
+    mmsi = f"{country_code}{trailing_digits}"
+    mid = mmsi[2:5]
+    return {
+        'name': 'Registration Country (MID)',
+        'value': ITU_MID.get(mid, 'Unknown'),
+        'raw_value': f"MMSI {mmsi}",
+    }
 
 def convert_baudot(bits: BitArray):
     msg_baudot_list = []
@@ -74,6 +111,14 @@ def convert_baudot(bits: BitArray):
             msg_baudot_list.append('?')
     msg_baudot = ''.join(msg_baudot_list)
     return msg_baudot
+
+def fill_tac_info(tac_subblock: dict, tac: str):
+    try:
+        beacon_info = TAC_MODELS[tac]
+    except KeyError:
+        beacon_info = {}
+    for key in ('manufacturer', 'model_name', 'last_rev_date', 'navigation'):
+        tac_subblock[key]['value'] = beacon_info.get(key, 'unknown')
 
 def parse_coarse_position(position_bits: BitArray, hemispheres: dict):
     """
@@ -99,6 +144,9 @@ def parse_RLS_location_protocol(beacon_id: BitArray):
         rls_loc_dict['beacon_type']['raw_value'] = beacon_id[15:17].bin
         rls_loc_dict['truncated_mmsi']['value'] = f"{truncated_MMSI.uint:06d}"
         rls_loc_dict['truncated_mmsi']['raw_value'] = truncated_MMSI.bin
+        parent_ship = parse_parent_ship_mmsi(beacon_id, f"{truncated_MMSI.uint:06d}")
+        if parent_ship:
+            rls_loc_dict['registration_country'] = parent_ship
     else:
         beacon_type_bin = beacon_id[15:17].bin
         beacon_type_str = BEACON_TYPE_lt[beacon_type_bin]
@@ -114,22 +162,40 @@ def parse_RLS_location_protocol(beacon_id: BitArray):
         rls_loc_dict['serial_num']['value'] = prod_serial_number.uint
         rls_loc_dict['serial_num']['raw_value'] = prod_serial_number.bin
 
-        try:
-            beacon_info = TAC_MODELS[full_tac]
-            rls_loc_dict['tac_subblock']['manufacturer']['value'] = beacon_info['manufacturer']
-            rls_loc_dict['tac_subblock']['model_name']['value'] = beacon_info['model_name']
-            rls_loc_dict['tac_subblock']['last_rev_date']['value'] = beacon_info['last_rev_date']
-            rls_loc_dict['tac_subblock']['navigation']['value'] = beacon_info['navigation']
-        except KeyError:
-            rls_loc_dict['tac_subblock']['manufacturer']['value'] = 'unknown'
-            rls_loc_dict['tac_subblock']['model_name']['value'] = 'unknown'
-            rls_loc_dict['tac_subblock']['last_rev_date']['value'] = 'unknown'
-            rls_loc_dict['tac_subblock']['navigation']['value'] = 'unknown'
+        fill_tac_info(rls_loc_dict['tac_subblock'], full_tac)
 
     rls_loc_dict['lat']['value'], rls_loc_dict['lat']['raw_value'] = parse_coarse_position(beacon_id[41:50], LAT)
     rls_loc_dict['lon']['value'], rls_loc_dict['lon']['raw_value'] = parse_coarse_position(beacon_id[50:], LON)
 
     return rls_loc_dict
+
+def parse_SGB_protocol(beacon_id: BitArray):
+    """
+    Second generation beacon 15 Hex ID: the first 60 bits of the 23 Hex ID (C/S T.018 3.6, Table 3.11).
+    Bits 1 to 14 (fixed '1', country code, fixed '101') are parsed by parse_beacon_id.
+    """
+    sgb_dict = deepcopy(SGB_PROTOCOL)
+
+    tac = beacon_id[14:30]
+    serial_number = beacon_id[30:44]
+    test_protocol = beacon_id[44:45]
+    vessel_id_type = beacon_id[45:48]
+    vessel_id_start = beacon_id[48:]
+
+    sgb_dict['tac']['value'] = tac.uint
+    if tac.uint in SYSTEM_BEACON_TACS:
+        sgb_dict['tac']['value'] = f"{tac.uint} (System beacon)"
+    sgb_dict['tac']['raw_value'] = tac.bin
+    fill_tac_info(sgb_dict['tac_subblock'], str(tac.uint))
+    sgb_dict['serial_num']['value'] = serial_number.uint
+    sgb_dict['serial_num']['raw_value'] = serial_number.bin
+    sgb_dict['test_protocol']['value'] = 'Test' if test_protocol.uint else 'Normal operation'
+    sgb_dict['test_protocol']['raw_value'] = test_protocol.bin
+    sgb_dict['vessel_id_type']['value'] = VESSEL_ID_TYPE_lt[vessel_id_type.bin]
+    sgb_dict['vessel_id_type']['raw_value'] = vessel_id_type.bin
+    sgb_dict['vessel_id_start']['raw_value'] = vessel_id_start.bin
+
+    return sgb_dict
 
 def parse_orbitography_protocol(beacon_id: BitArray):
     orbitography_dict = deepcopy(ORBITOGRAPHY_PROTOCOL)
@@ -163,6 +229,9 @@ def parse_EPIRB_maritime_user_protocol(beacon_id: BitArray):
     epirb_dict['spare']['raw_value'] = spare_bits.bin
     epirb_dict['auxiliary_device_type']['value'] = AUXILIAR_DEVICE_TYPE_lt[auxiliary_device.bin]
     epirb_dict['auxiliary_device_type']['raw_value'] = auxiliary_device.bin
+    parent_ship = parse_parent_ship_mmsi(beacon_id, mmsi_baudot)
+    if parent_ship:
+        epirb_dict['registration_country'] = parent_ship
 
     return epirb_dict
 
@@ -179,6 +248,11 @@ PROTOCOL_CODES = {
     {
         "name": "EPIRB - Maritime User Protocol",
         "parse_function": parse_EPIRB_maritime_user_protocol,
+    },
+    "101":
+    {
+        "name": "Second Generation Beacon",
+        "parse_function": parse_SGB_protocol,
     },
     "1110":
     {

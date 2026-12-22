@@ -12,6 +12,8 @@ Then, the Beacon-ID for each of these services contains partial data of a Cospas
 
 * Orbitography Protocol -> Transmitted in the `Test Service`
 * RLS Location Protocol -> Transmitted in the `Acknowledgment Service Type-1` and `Test Service`
+* EPIRB - Maritime User Protocol
+* Second Generation Beacon 15 Hex ID (C/S T.018) -> Seen on 2026/12/15 with the spare message code `0011`, sent to a system test beacon. Probably a trial of the RLS Type-3 Two-Way Communication service, whose message format is not published yet.
 
 If more protocols are seen in the future, we will implement them.
 
@@ -39,8 +41,9 @@ messages and the EWSS messages.
 
 positional arguments:
   in_file
-  out_file              file for the SAR messages, the EWSS messages are saved
-                        in <out_file>_ewss.json (default: sar_output.json)
+  out_file              base name of the output files <out_file>_sar.json and
+                        <out_file>_ewss.json (default: in_file without its
+                        extension)
 
 options:
   -h, --help            show this help message and exit
@@ -51,9 +54,48 @@ options:
                         create different file with all the unknown protocols
 ```
 
-The SAR and EWSS messages are extracted in a single run and saved in two different files. For the EWSS only the raw 160 bits of each message are extracted, the content is not decoded yet.
+The SAR and EWSS messages are extracted in a single run and saved in two different files. The EWSS file contains the raw 160 bits of each message and its decoded content.
 
-Example console output:
+The content of the EWSS messages follows the Common Alert Message Format ([CAMF v1.2](documentation/EWSS-CAMF_v1.2.pdf)). Its position in the message is the one transmitted on 2026/12/01, which is different from the [OS SIS ICD v2.3](documentation/Galileo_OS_SIS_ICD_v2.3.pdf). Messages with any other format are saved without decoding, with the format `Unknown`.
+
+To run the tests:
+
+```[shell]
+python3 -m unittest discover -s tests
+```
+
+Example console output of an EWSS message:
+
+```[shell]
+2026/12/01 11:10:15 - 2447 213033 - SVID 05
+        Message Code: EWSS (0101)
+        EWSS Data: 4d848e8835808c05bf27865c1ccf026000000000
+        Format: Transmitted on 2026/12/01
+                Alert ID: 361238835
+                Message Type: Alert (01)
+                Country/Region: Italy (001101100)
+                Provider: Provider 5 (00100)
+                Hazard: MET - Heat wave (1000111)
+                Severity: Moderate - possible threat to life or property (01)
+                Hazard Onset (UTC): 2026/12/01 11:00 (0 00100000110101)
+                Hazard Duration: between 6 and 12 hours (10)
+                Instruction Library: International library (0)
+                Library Version: 1 (000)
+                Instruction A: Seek out a cellar or interior rooms on lower floors. (00100)
+                Instruction B: Moderate intensity weather phenomena expected. BE AWARE, keep up to date with the latest weather forecast. Moderate damages to people and properties may occur, especially to those vulnerable or in exposed areas. (01100)
+                Centre latitude [deg]: 44.406043 (1011111100100111)
+                Centre longitude [deg]: 8.944313 (10000110010111000)
+                Semi-major axis [km]: 1.788 (00111)
+                Semi-minor axis [km]: 1.322 (00110)
+                Azimuth from East to North [deg]: -5.625 (011110)
+                Specific Settings: Improved resolution of main ellipse (00 000100110000000)
+                        Refined centre latitude [deg]: 44.406043 (000)
+                        Refined centre longitude [deg]: 8.945686 (100)
+                        Refined semi-major axis [km]: 1.439 (110)
+                        Refined semi-minor axis [km]: 1.322 (000)
+```
+
+Example console output of SAR messages:
 
 ```[shell]
 2024/05/08 01:03:55 - 2313 263053 - SVID 09

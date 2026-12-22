@@ -96,6 +96,38 @@ RLS_LOCATION_PROTOCOL = {
     },
 }
 
+SGB_PROTOCOL = {
+    'tac': {
+        'name': 'C/S TAC',
+    },
+    'tac_subblock': {
+        'manufacturer': {
+            'name': 'Manufacturer',
+        },
+        'model_name': {
+            'name': 'Model',
+        },
+        'last_rev_date': {
+            'name': 'Last rev. Date',
+        },
+        'navigation': {
+            'name': 'Nav Info',
+        },
+    },
+    'serial_num': {
+        'name': 'Serial Number',
+    },
+    'test_protocol': {
+        'name': 'Test Protocol Flag',
+    },
+    'vessel_id_type': {
+        'name': 'Aircraft/Vessel ID Type',
+    },
+    'vessel_id_start': {
+        'name': 'Aircraft/Vessel ID (first 12 bits)',
+    },
+}
+
 ORBITOGRAPHY_PROTOCOL = {
     'beacon_id_text': {
         'name': 'Orbitography Beacon ID',
