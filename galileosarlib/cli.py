@@ -4,8 +4,7 @@ import os
 from copy import deepcopy
 from bitstring import BitArray
 
-from galileosarlib.sbf import SBF
-from galileosarlib.pages import SARFormat
+from galileosarlib.sbf import SBF, SarPage
 from galileosarlib.beacon_id import parse_beacon_id
 from galileosarlib.ewss import parse_ewss_message
 from galileosarlib.gst import RLM, MESSAGE_CODES, GST
@@ -25,14 +24,14 @@ class MessageAssembler:
         self.last_gst = GST(wn=0, tow=0)
         self.svid = svid
 
-    def _start_message(self, sar_data: SARFormat):
+    def _start_message(self, sar_data: SarPage):
         self.current_message.clear()
         self.rlm_id = sar_data.rlm_id
         self.start_gst = sar_data.gst
         self.last_gst = sar_data.gst
         self.current_message.append(sar_data.rlm_data)
 
-    def _is_sync(self, sar_data: SARFormat) -> bool:
+    def _is_sync(self, sar_data: SarPage) -> bool:
         return (sar_data.gst == self.last_gst + 2) and (sar_data.rlm_id == self.rlm_id)
 
     def _is_complete(self):
@@ -42,7 +41,7 @@ class MessageAssembler:
     def _is_ewss(self) -> bool:
         return self.rlm_id == RLM.LONG_RLM and self.current_message[60:64].bin == EWSS_MESSAGE_CODE
 
-    def new_sar_data(self, sar_data: SARFormat):
+    def new_sar_data(self, sar_data: SarPage):
 
         if sar_data.start_bit:
             self._start_message(sar_data)
@@ -126,9 +125,6 @@ def main():
     ewss_messages = []
 
     for sar_data in SBF(args.in_file):
-
-        if not sar_data.is_nominal_page:
-            continue
 
         message = assembler_by_svid[sar_data.svid].new_sar_data(sar_data)
 
