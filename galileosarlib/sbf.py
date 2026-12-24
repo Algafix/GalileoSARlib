@@ -1,6 +1,6 @@
 from bitstring import BitArray
 
-from input_modules.base_class import PageIterator, SARFormat, GAL_BAND
+from galileosarlib.pages import PageIterator, SARFormat, GAL_BAND
 
 
 SYNC = b'$@'

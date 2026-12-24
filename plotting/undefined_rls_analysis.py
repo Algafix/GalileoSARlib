@@ -2,10 +2,10 @@
 # Summary of the SAR messages whose Beacon ID protocol is unknown,
 # the <name>_unknown_protocols.json file created by extract_sar_ewss.py -u
 ###########################################################################
-from auxiliar_plot import ROOT, is_ewss, parse_input_file, read_json
+from auxiliar_plot import is_ewss, parse_input_file, read_json
 
 in_file = parse_input_file("Summary of the SAR messages with an unknown Beacon ID protocol",
-                           default=ROOT / 'ENC25_DATA' / 'ENC25_unknown_protocols.json', epilog=None)
+                           default='ENC25_DATA/ENC25_unknown_protocols.json', epilog=None)
 
 undefined_rls_dict = {
     "SHORT_RLM": {

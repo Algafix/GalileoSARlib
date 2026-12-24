@@ -16,7 +16,7 @@ from datetime import datetime, timedelta
 
 from bitstring import BitArray
 
-from auxiliary.EWM_aux import (EWMEnum, MessageType, CountryRegion, Hazard, Severity, HazardDuration, LibrarySelection,
+from galileosarlib.camf_tables import (EWMEnum, MessageType, CountryRegion, Hazard, Severity, HazardDuration, LibrarySelection,
                                InternationalLibraryA, InternationalLibraryB, InternationalLibraryC,
                                SpecificSettings, HAZARD_DETAILS)
 

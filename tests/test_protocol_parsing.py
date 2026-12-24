@@ -1,14 +1,9 @@
-import sys
 import unittest
-from pathlib import Path
-
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
 
 from bitstring import BitArray
 
-from auxiliary.mod_baudot_code import MOD_BAUDOT_CODE
-from auxiliary.protocol_parsing import parse_beacon_id
+from galileosarlib.baudot import MOD_BAUDOT_CODE
+from galileosarlib.beacon_id import parse_beacon_id
 
 BAUDOT = {char: bits for bits, char in MOD_BAUDOT_CODE.items()}
 

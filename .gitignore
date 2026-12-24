@@ -10,3 +10,6 @@ ENC25_DATA/JSON/**
 ENC25_DATA/SBF/**
 
 .vscode/
+.github/
+galileosarlib.egg-info/
+IMPROVEMENT_PLAN.md

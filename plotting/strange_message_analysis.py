@@ -1,12 +1,9 @@
 #
 # Print the test messages with a Beacon ID starting with AAAAA, which is not a Cospas-Sarsat protocol
 ###########################################################################
-import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from bitstring import BitArray
-from auxiliary.protocol_parsing import convert_baudot
+from galileosarlib.beacon_id import convert_baudot
 from auxiliar_plot import is_strange, load_messages, parse_input_file
 
 msg_beaconid = {}

@@ -1,7 +1,7 @@
 from enum import Enum
 from bitstring import BitArray
 
-from auxiliary.aux_classes import RLM, GST
+from galileosarlib.gst import RLM, GST
 
 class GAL_BAND(str, Enum):
     E1B = 'E1-B'

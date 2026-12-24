@@ -7,8 +7,7 @@ from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
 
-ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_INPUT = ROOT / 'raw_data' / 'sept100.json'
+DEFAULT_INPUT = 'raw_data/sept100.json'
 
 MAX_GAL_SATS = 36
 ALL_GAL_SATS = np.arange(1, MAX_GAL_SATS+1)

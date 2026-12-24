@@ -4,10 +4,10 @@ from copy import deepcopy
 from enum import Enum
 from pathlib import Path
 from bitstring import BitArray
-from auxiliary.mod_baudot_code import MOD_BAUDOT_CODE
-from auxiliary.json_templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, SGB_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
+from galileosarlib.baudot import MOD_BAUDOT_CODE
+from galileosarlib.templates import BASE_BEACON_ID, RLS_LOCATION_PROTOCOL, SGB_PROTOCOL, ORBITOGRAPHY_PROTOCOL, EPIRB_MARITIME_USER_PROTOCOL
 
-TABLES_DIR = Path(__file__).resolve().parent
+TABLES_DIR = Path(__file__).resolve().parent / 'tables'
 
 with open(TABLES_DIR / 'ITU_MID.json', 'r') as itu_mid_file:
     # https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/mid.aspx

@@ -1,16 +1,12 @@
 import json
-import sys
 import unittest
 from datetime import datetime
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT))
 
 from bitstring import BitArray
 
-from auxiliary.EWM_aux import HAZARD_DETAILS, InternationalLibraryB
-from auxiliary.ewss_parsing import CAMF_FIELDS, axis_length, parse_ewss_message
+from galileosarlib.camf_tables import HAZARD_DETAILS, InternationalLibraryB
+from galileosarlib.ewss import CAMF_FIELDS, axis_length, parse_ewss_message
 
 TUESDAY = datetime(2026, 12, 1, 12, 0, 0)
 
@@ -38,7 +34,7 @@ def decode(reception=TUESDAY, **values) -> dict:
 class TestRecordedMessages(unittest.TestCase):
 
     def test_messages_of_2026_12_01(self):
-        with open(ROOT / 'tests' / 'ewss_2026_12_01.json') as fd:
+        with open('tests/ewss_2026_12_01.json') as fd:
             messages = json.load(fd)
         self.assertEqual(len(messages), 17)
         for expected in messages:

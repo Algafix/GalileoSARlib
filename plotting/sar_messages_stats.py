@@ -5,14 +5,11 @@
 # - Protocols in the Test and Acknowledgement services
 # - Test messages with a Beacon ID starting with AAAAA
 ###########################################################################
-import sys
-from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import matplotlib.pyplot as plt
 
 from bitstring import BitArray
-from auxiliary.protocol_parsing import convert_baudot
+from galileosarlib.beacon_id import convert_baudot
 from auxiliar_plot import is_ewss, is_strange, load_messages, nested_pie_colors, parse_input_file, reception_period
 
 
