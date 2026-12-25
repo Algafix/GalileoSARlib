@@ -1,10 +1,11 @@
 #
-# Summary of the SAR messages whose Beacon ID protocol is unknown,
-# the <name>_unknown_protocols.json file created by extract_sar_ewss.py -u
+# Summary of the SAR messages that could not be decoded correctly, the <name>_unknown.json file
+# created by extract_sar_ewss.py -u. In the older <name>_unknown_protocols.json files, the ones
+# with an unknown Beacon ID protocol.
 ###########################################################################
 from auxiliar_plot import is_ewss, parse_input_file, read_json
 
-in_file = parse_input_file("Summary of the SAR messages with an unknown Beacon ID protocol",
+in_file = parse_input_file("Summary of the SAR messages that could not be decoded correctly",
                            default='ENC25_DATA/ENC25_unknown_protocols.json', epilog=None)
 
 undefined_rls_dict = {
@@ -21,7 +22,7 @@ undefined_rls_dict = {
 }
 
 all_messages = read_json(in_file)
-# The older extract_sar.py also saved the EWSS messages in this file
+# This file can also have EWSS messages
 all_long_json = [message for message in all_messages if not is_ewss(message)]
 print(f"{len(all_messages) - len(all_long_json)} EWSS messages ignored")
 

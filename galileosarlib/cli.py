@@ -38,7 +38,7 @@ class MessageAssembler:
                 self.rlm_id == RLM.LONG_RLM and len(self.current_message) == 160)
 
     def _is_ewss(self) -> bool:
-        """Code 0101 is always EWSS"""
+        """Code 0101 is always EWSS, exclusively reserved for it (ICD 5.3)"""
         return self.current_message[60:64].bin == MESSAGE_CODES.EWSS.value
 
     def new_sar_data(self, sar_data: SarPage):
@@ -101,10 +101,13 @@ def parse_arguments():
     parser.add_argument('in_file', nargs='?', default='24_hours.sbf')
     parser.add_argument('out_file', nargs='?',
                         help="base name of the output files <out_file>_sar.json and <out_file>_ewss.json (default: in_file without its extension)")
-    parser.add_argument('-s', '--skip-test', action='store_true', help="don't show the SAR Test Service messages")
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument('-e', '--ewss-only', action='store_true', help="extract only the EWSS messages, the SAR file is not created")
-    mode.add_argument('-u', '--unknown-protocols', action='store_true', help="create different file with all the unknown protocols")
+    parser.add_argument('-u', '--unknown', action='store_true',
+                        help="create also the file <out_file>_unknown.json with the messages that could not be decoded correctly")
+    console = parser.add_argument_group('console options', "what is printed, the files always have all the messages")
+    console.add_argument('-t', '--skip-test', action='store_true', help="don't print the SAR Test Service messages")
+    only = console.add_mutually_exclusive_group()
+    only.add_argument('-e', '--ewss-only', action='store_true', help="print only the EWSS messages")
+    only.add_argument('-s', '--sar-only', action='store_true', help="print only the SAR return link messages")
     return parser.parse_args()
 
 
@@ -112,8 +115,8 @@ def main():
 
     args = parse_arguments()
     out_name = os.path.splitext(args.out_file or args.in_file)[0]
-    c_logger = ConsoleLogger(args.skip_test, args.ewss_only)
-    file_logger = FileLogger(out_name, args.ewss_only, args.unknown_protocols)
+    c_logger = ConsoleLogger(args.skip_test, args.ewss_only, args.sar_only)
+    file_logger = FileLogger(out_name, args.unknown)
 
     assembler_by_svid = [MessageAssembler(svid) for svid in range(37)]
 
@@ -125,6 +128,8 @@ def main():
 
         c_logger.print(message)
         file_logger.log(message)
+
+    file_logger.close()
 
 
 if __name__ == '__main__':

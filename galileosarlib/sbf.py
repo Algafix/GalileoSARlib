@@ -41,7 +41,7 @@ def parse_inav(block: bytes) -> SarPage | None:
     crc_passed = block[15]
     signal = block[17] & 0x1F
 
-    if not crc_passed or signal != GAL_L1BC or tow == TOW_DNU or wn_c == WNc_DNU or not 1<= svid <= 27:
+    if not crc_passed or signal != GAL_L1BC or tow == TOW_DNU or wn_c == WNc_DNU or not 1<= svid <= 36:
         return None
 
     nav_bits_raw = block[20:20 + 4 * 8]  # 4 bytes * 8 blocks of 4 bytes each
@@ -117,6 +117,7 @@ class SBF(PageIterator):
                 self.file.seek(self.file_pos)
 
         if page is None:
+            self.file.close()
             raise StopIteration
 
         return page

@@ -20,6 +20,7 @@ from galileosarlib.camf_tables import (EWMEnum, MessageType, CountryRegion, Haza
                                InternationalLibraryA, InternationalLibraryB, InternationalLibraryC,
                                SpecificSettings, HAZARD_DETAILS)
 
+MESSAGE_BITS = 160
 FORMAT_NAME = 'Transmitted on 2026/12/01'
 CAMF_SLICES = (slice(0, 56), slice(64, 130))
 ZERO_SLICES = (slice(56, 60), slice(130, 159))
@@ -193,12 +194,14 @@ def parse_camf(camf_bits: BitArray, reception_time: datetime) -> dict:
     }
 
 def is_known_format(message: BitArray) -> bool:
+    if len(message) != MESSAGE_BITS:
+        return False
     return message.count(True) % 2 == 0 and not any(message[zeros].any(True) for zeros in ZERO_SLICES)
 
 def parse_ewss_message(message: BitArray, reception_time: datetime) -> dict:
     """
     The official format is not what we have seen in the wild. To be adapted in the future.
-    :param message: The 160 bits of the message, including the message code.
+    :param message: The bits of the message, including the message code. Only the 160 bits ones can have a known format.
     :param reception_time: UTC time of the first page of the message.
     :return: Dict with the format and, only if the format is known, the decoded CAMF.
     """

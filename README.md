@@ -34,27 +34,33 @@ Usage
 ---
 
 ```[shell]
-usage: extract_sar_ewss.py [-h] [-s] [-e | -u] [in_file] [out_file]
+usage: extract_sar_ewss.py [-h] [-u] [-t] [-e | -s] [in_file] [out_file]
 
 Parse the Galileo I/NAV message for E1-B to extract the SAR return link
 messages and the EWSS messages.
 
 positional arguments:
   in_file
-  out_file              base name of the output files <out_file>_sar.json and
-                        <out_file>_ewss.json (default: in_file without its
-                        extension)
+  out_file         base name of the output files <out_file>_sar.json and
+                   <out_file>_ewss.json (default: in_file without its
+                   extension)
 
 options:
-  -h, --help            show this help message and exit
-  -s, --skip-test       don't show the SAR Test Service messages
-  -e, --ewss-only       extract only the EWSS messages, the SAR file is not
-                        created
-  -u, --unknown-protocols
-                        create different file with all the unknown protocols
+  -h, --help       show this help message and exit
+  -u, --unknown    create also the file <out_file>_unknown.json with the
+                   messages that could not be decoded correctly
+
+console options:
+  what is printed, the files always have all the messages
+
+  -t, --skip-test  don't print the SAR Test Service messages
+  -e, --ewss-only  print only the EWSS messages
+  -s, --sar-only   print only the SAR return link messages
 ```
 
-The SAR and EWSS messages are extracted in a single run and saved in two different files. The EWSS file contains the raw 160 bits of each message and its decoded content.
+The SAR and EWSS messages are extracted in a single run and always saved in two different files, one for each type. The console options only change what is printed. The EWSS file contains the raw bits of each message and its decoded content.
+
+With `-u`, the messages that could not be decoded correctly are also copied to `<out_file>_unknown.json`, with the reasons in `unknown_reasons`: wrong parity, spare message code, first page replaced by a spare page (see [EXTRA_ANALYSIS.md](EXTRA_ANALYSIS.md)), Beacon ID protocol unknown or not decoded, and EWSS format unknown. The checks are in [unknown.py](galileosarlib/unknown.py).
 
 The content of the EWSS messages follows the Common Alert Message Format ([CAMF v1.2](documentation/EWSS-CAMF_v1.2.pdf)). Its position in the message is the one transmitted on 2026/12/01, which is different from the [OS SIS ICD v2.3](documentation/Galileo_OS_SIS_ICD_v2.3.pdf). Messages with any other format are saved without decoding, with the format `Unknown`.
 
@@ -160,4 +166,4 @@ python3 plotting/offset_analysis.py raw_data/sept100.json
 * `orbitography_analysis.py`: Orbitography Protocol messages by satellite and reference beacon.
 * `rls_loc_prot_analysis.py`: RLS Location Protocol messages by beacon type and registration country.
 * `strange_message_analysis.py`: prints the test messages with a Beacon ID starting with `AAAAA`.
-* `undefined_rls_analysis.py`: summary of the `<name>_unknown_protocols.json` file created with `extract_sar_ewss.py -u`.
+* `undefined_rls_analysis.py`: summary of the SAR messages in the `<name>_unknown.json` file created with `extract_sar_ewss.py -u`, or in an older `<name>_unknown_protocols.json`.

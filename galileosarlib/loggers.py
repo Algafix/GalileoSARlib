@@ -1,13 +1,15 @@
 from io import TextIOWrapper
 import json
 from galileosarlib.sar_ewss_enums import MESSAGE_CODES
+from galileosarlib.unknown import unknown_reasons
 
 
 class ConsoleLogger:
 
-    def __init__(self, skip_test=False, ewss_only=False):
+    def __init__(self, skip_test=False, ewss_only=False, sar_only=False):
         self.skip_test = skip_test
         self.ewss_only = ewss_only
+        self.sar_only = sar_only
 
     def _print_sar_ewss_message(self, sar_message: dict, tab='\t'):
         for key, block in sar_message.items():
@@ -27,7 +29,9 @@ class ConsoleLogger:
                     print(f"{tab}{key}: None")
 
     def print(self, message: dict):
-        if self.ewss_only and message['message_code']['value'] != MESSAGE_CODES.EWSS.name:
+        is_ewss = message['message_code']['value'] == MESSAGE_CODES.EWSS.name
+
+        if (self.ewss_only and not is_ewss) or (self.sar_only and is_ewss):
             return
 
         if self.skip_test and message['message_code']['value'] == MESSAGE_CODES.TEST_SERVICE.name:
@@ -37,32 +41,46 @@ class ConsoleLogger:
 
 
 class FileLogger:
+    """
+    Saves the SAR and the EWSS messages, each type in its own file, and optionally another file with
+    a copy of the messages not decoded correctly. The files are a valid JSON list after each message.
+    """
 
-    def __init__(self, out_name: str, ewss_only=False, unknown_protocols=False):
+    EMPTY_LIST = '[\n]'
+
+    def __init__(self, out_name: str, unknown=False):
         self.out_name = out_name
-        self.ewss_only = ewss_only
-        self.sar_file = open(f"{out_name}_sar.json", 'w')
-        self.ewss_file = open(f"{out_name}_ewss.json", 'w')
-        self.unknown_protocols_file = open(f"{out_name}_unknown_protocols.json", 'w') if unknown_protocols else None
+        self.sar_file = self._open('sar')
+        self.ewss_file = self._open('ewss')
+        self.unknown_file = self._open('unknown') if unknown else None
+
+    def _open(self, name: str) -> TextIOWrapper:
+        file = open(f"{self.out_name}_{name}.json", 'w')
+        file.write(self.EMPTY_LIST)
+        file.flush()
+        return file
 
     def _continous_json_file_writer(self, message: dict, file: TextIOWrapper):
         fpos = file.tell()
-        if fpos == 0:
-            file.write(f"[\n{json.dumps(message, indent=2)}\n]")
-        else:
-            file.seek(file.tell() - 2)
-            file.write(f",\n{json.dumps(message, indent=2)}\n]")
+        separator = '' if fpos == len(self.EMPTY_LIST) else ','
+        file.seek(fpos - 2)
+        file.write(f"{separator}\n{json.dumps(message, indent=2)}\n]")
+        file.flush()
 
     def log(self, message: dict):
 
         if message['message_code']['value'] == MESSAGE_CODES.EWSS.name:
             self._continous_json_file_writer(message, self.ewss_file)
-            if self.ewss_only:
-                return
+        else:
+            self._continous_json_file_writer(message, self.sar_file)
 
-        self._continous_json_file_writer(message, self.sar_file)
-        if self.unknown_protocols_file and message['beacon_id_parsing_subblock']['protocol_code']['value'] == 'Unknown':
-            self._continous_json_file_writer(message, self.unknown_protocols_file)
+        if self.unknown_file and (reasons := unknown_reasons(message)):
+            self._continous_json_file_writer({'unknown_reasons': reasons, **message}, self.unknown_file)
+
+    def close(self):
+        for file in (self.sar_file, self.ewss_file, self.unknown_file):
+            if file:
+                file.close()
 
 
 class LiveLogger:
