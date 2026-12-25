@@ -1,16 +1,15 @@
 import argparse
-import json
 import os
 from copy import deepcopy
 from bitstring import BitArray
 
 from galileosarlib.sbf import SBF, SarPage
+from galileosarlib.loggers import ConsoleLogger, FileLogger
 from galileosarlib.beacon_id import parse_beacon_id
 from galileosarlib.ewss import parse_ewss_message
-from galileosarlib.gst import RLM, MESSAGE_CODES, GST
-from galileosarlib.templates import print_sar_message, BASE_SAR_MESSAGE, BASE_EWSS_MESSAGE
-
-EWSS_MESSAGE_CODE = '0101'
+from galileosarlib.gst import GST
+from galileosarlib.sar_ewss_enums import RLM, MESSAGE_CODES
+from galileosarlib.templates import BASE_SAR_MESSAGE, BASE_EWSS_MESSAGE
 
 class MessageAssembler:
     """
@@ -39,7 +38,8 @@ class MessageAssembler:
                 self.rlm_id == RLM.LONG_RLM and len(self.current_message) == 160)
 
     def _is_ewss(self) -> bool:
-        return self.rlm_id == RLM.LONG_RLM and self.current_message[60:64].bin == EWSS_MESSAGE_CODE
+        """Code 0101 is always EWSS"""
+        return self.current_message[60:64].bin == MESSAGE_CODES.EWSS.value
 
     def new_sar_data(self, sar_data: SarPage):
 
@@ -67,8 +67,8 @@ class MessageAssembler:
 
         ewss_message_dict = deepcopy(BASE_EWSS_MESSAGE)
         self._fill_metadata(ewss_message_dict)
-        ewss_message_dict['message_code']['value'] = 'EWSS'
-        ewss_message_dict['message_code']['raw_value'] = EWSS_MESSAGE_CODE
+        ewss_message_dict['message_code']['value'] = MESSAGE_CODES.EWSS.name
+        ewss_message_dict['message_code']['raw_value'] = MESSAGE_CODES.EWSS.value
         ewss_message_dict['ewss_data']['raw_value'] = self.current_message.hex
         ewss_message_dict.update(parse_ewss_message(self.current_message, self.start_gst.utc))
 
@@ -108,49 +108,23 @@ def parse_arguments():
     return parser.parse_args()
 
 
-def save_json(messages: list, filename: str):
-    with open(filename, 'w') as fd:
-        json.dump(messages, fd, indent=2)
-    print(f"{len(messages)} messages saved in {filename}")
-
-
 def main():
 
     args = parse_arguments()
     out_name = os.path.splitext(args.out_file or args.in_file)[0]
+    c_logger = ConsoleLogger(args.skip_test, args.ewss_only)
+    file_logger = FileLogger(out_name, args.ewss_only, args.unknown_protocols)
 
     assembler_by_svid = [MessageAssembler(svid) for svid in range(37)]
-    sar_messages = []
-    unknown_protocol_sar_messages = []
-    ewss_messages = []
 
     for sar_data in SBF(args.in_file):
 
         message = assembler_by_svid[sar_data.svid].new_sar_data(sar_data)
-
         if message is None:
             continue
 
-        if message['message_code']['value'] == 'EWSS':
-            ewss_messages.append(message)
-            print_sar_message(message)
-            continue
-
-        if args.ewss_only:
-            continue
-
-        sar_messages.append(message)
-        if args.skip_test and message['message_code']['value'] == MESSAGE_CODES.TEST_SERVICE.name:
-            continue
-        if args.unknown_protocols and message['beacon_id_parsing_subblock']['protocol_code']['value'] == 'Unknown':
-            unknown_protocol_sar_messages.append(message)
-        print_sar_message(message)
-
-    if not args.ewss_only:
-        save_json(sar_messages, f"{out_name}_sar.json")
-    if args.unknown_protocols:
-        save_json(unknown_protocol_sar_messages, f"{out_name}_unknown_protocols.json")
-    save_json(ewss_messages, f"{out_name}_ewss.json")
+        c_logger.print(message)
+        file_logger.log(message)
 
 
 if __name__ == '__main__':

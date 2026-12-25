@@ -1,21 +1,4 @@
 
-def print_sar_message(sar_message: dict, tab='\t'):
-    for key, block in sar_message.items():
-        if key == 'metadata':
-            print(f"{block['utc']} - {block['wn']} {block['tow']} - SVID {block['svid']}")
-        else:
-            try:
-                if 'subblock' in key:
-                    print_sar_message(block, tab+'\t')
-                elif 'value' in block and 'raw_value' in block:
-                    print(f"{tab}{block['name']}: {block['value']} ({block['raw_value']})")
-                elif 'raw_value' in block:
-                    print(f"{tab}{block['name']}: {block['raw_value']}")
-                elif 'value' in block:
-                    print(f"{tab}{block['name']}: {block['value']}")
-            except Exception:
-                print(f"{tab}{key}: None")
-
 BASE_SAR_MESSAGE = {
     'metadata' : {},
     'rlm_id': {

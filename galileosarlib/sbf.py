@@ -5,7 +5,8 @@ from dataclasses import dataclass
 
 from bitstring import BitArray
 
-from galileosarlib.gst import RLM, GST
+from galileosarlib.gst import GST
+from galileosarlib.sar_ewss_enums import RLM
 
 
 SYNC = b'$@'

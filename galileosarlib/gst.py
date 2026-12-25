@@ -1,22 +1,5 @@
-from enum import IntEnum, Enum
-from typing import Union
 from datetime import datetime, timedelta
-
 from bitstring import BitArray
-
-
-class RLM(IntEnum):
-    SHORT_RLM = 0
-    LONG_RLM = 1
-
-class MESSAGE_CODES(Enum):
-    ACK_SERVICE     = '0001'
-    TEST_SERVICE    = '1111'
-    SPARE           = 'spare'
-    @classmethod
-    def _missing_(cls, value):
-        return cls.SPARE
-
 
 LEN_GST = 32
 LEN_WN = 12
