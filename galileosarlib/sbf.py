@@ -45,7 +45,7 @@ def parse_inav(block: bytes) -> SarPage | None:
         return None
 
     nav_bits_raw = block[20:20 + 4 * 8]  # 4 bytes * 8 blocks of 4 bytes each
-    nav_bits = BitArray(hex="".join([nav_bits_raw[i:i + 4][::-1].hex() for i in range(0, len(nav_bits_raw), 4)])[:NAV_REAL_SIZE])
+    nav_bits = BitArray(hex="".join(nav_bits_raw[i:i + 4][::-1].hex() for i in range(0, len(nav_bits_raw), 4)))[:NAV_REAL_SIZE]
     nav_bits.insert('0b000000', 114)
 
     if nav_bits[1] or nav_bits[2:8].uint == 63:  # alert or dummy page
