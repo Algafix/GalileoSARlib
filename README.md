@@ -30,6 +30,17 @@ You may be interested in the presentation given at the European Conference of Na
 * Paper: [local](ENC25_DATA/ENC25_SAR_paper.pdf) - [online](https://www.mdpi.com/2673-4591/126/1/13)
 * Slides: [local](ENC25_DATA/ENC25_SAR_presentation.pdf)
 
+Installation
+---
+
+Python 3.11 or newer is required. From the root of the repository, preferably in a virtual environment:
+
+```[shell]
+pip install .              # the library and the galileosar command
+```
+
+After installing, `galileosar` and `python3 extract_sar_ewss.py` are the same program.
+
 Usage
 ---
 
