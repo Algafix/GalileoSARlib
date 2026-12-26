@@ -4,8 +4,13 @@
 *$py.class
 .idea/
 **.sbf
+!tests/data/*.sbf
 
 ENC25_DATA/**.json
 ENC25_DATA/JSON/**
 ENC25_DATA/SBF/**
 
+.vscode/
+.github/
+galileosarlib.egg-info/
+IMPROVEMENT_PLAN.md

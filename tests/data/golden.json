@@ -1,0 +1,6613 @@
+{
+ "sar": [
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205343,
+    "utc": "2026/12/01 09:02:05",
+    "svid": "34"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a96348e6630f150"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Denmark - Greenland",
+     "raw_value": 331
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SON-EU6",
+     "raw_value": "110100100011100110011000110000111100010101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205343,
+    "utc": "2026/12/01 09:02:05",
+    "svid": "15"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a96348e6630f150"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Denmark - Greenland",
+     "raw_value": 331
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SON-EU6",
+     "raw_value": "110100100011100110011000110000111100010101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205347,
+    "utc": "2026/12/01 09:02:09",
+    "svid": "31"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c027d2d630f0a0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Spain",
+     "raw_value": 224
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "MSP-EU4",
+     "raw_value": "100111110100101101011000110000111100001010"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205347,
+    "utc": "2026/12/01 09:02:09",
+    "svid": "36"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c027d2d630f0a0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Spain",
+     "raw_value": 224
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "MSP-EU4",
+     "raw_value": "100111110100101101011000110000111100001010"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205403,
+    "utc": "2026/12/01 09:03:05",
+    "svid": "31"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9a2299ae630f010"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Cyprus (Republic of)",
+     "raw_value": 209
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "LNC-EU5",
+     "raw_value": "101001100110101110011000110000111100000001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205403,
+    "utc": "2026/12/01 09:03:05",
+    "svid": "28"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9a2299ae630f010"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Cyprus (Republic of)",
+     "raw_value": 209
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "LNC-EU5",
+     "raw_value": "101001100110101110011000110000111100000001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205463,
+    "utc": "2026/12/01 09:04:05",
+    "svid": "28"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "d282ac3c630f1c0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "France - Reunion (French Department of)",
+     "raw_value": 660
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "REU-EU7",
+     "raw_value": "101010110000111100011000110000111100011100"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205523,
+    "utc": "2026/12/01 09:05:05",
+    "svid": "05"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a96348e6630f150"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Denmark - Greenland",
+     "raw_value": 331
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SON-EU6",
+     "raw_value": "110100100011100110011000110000111100010101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205523,
+    "utc": "2026/12/01 09:05:05",
+    "svid": "34"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c027d2d630f0a0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Spain",
+     "raw_value": 224
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "MSP-EU4",
+     "raw_value": "100111110100101101011000110000111100001010"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205523,
+    "utc": "2026/12/01 09:05:05",
+    "svid": "36"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c027d2d630f0a0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Spain",
+     "raw_value": 224
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "MSP-EU4",
+     "raw_value": "100111110100101101011000110000111100001010"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205523,
+    "utc": "2026/12/01 09:05:05",
+    "svid": "15"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a96348e6630f150"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Denmark - Greenland",
+     "raw_value": 331
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SON-EU6",
+     "raw_value": "110100100011100110011000110000111100010101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205631,
+    "utc": "2026/12/01 09:06:53",
+    "svid": "31"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9a2299ae630f010"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Cyprus (Republic of)",
+     "raw_value": 209
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "LNC-EU5",
+     "raw_value": "101001100110101110011000110000111100000001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205643,
+    "utc": "2026/12/01 09:07:05",
+    "svid": "31"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "d282ac3c630f1c0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000100000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "France - Reunion (French Department of)",
+     "raw_value": 660
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "REU-EU7",
+     "raw_value": "101010110000111100011000110000111100011100"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205647,
+    "utc": "2026/12/01 09:07:09",
+    "svid": "28"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9a2299ae630f010"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010000000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Cyprus (Republic of)",
+     "raw_value": 209
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "LNC-EU5",
+     "raw_value": "101001100110101110011000110000111100000001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211343,
+    "utc": "2026/12/01 10:42:05",
+    "svid": "05"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c621a74630f1d0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010001000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "France",
+     "raw_value": 227
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "TLS-EU1",
+     "raw_value": "100001101001110100011000110000111100011101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211343,
+    "utc": "2026/12/01 10:42:05",
+    "svid": "31"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "9c621a74630f1d0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010001000000011"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "1"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "France",
+     "raw_value": 227
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "TLS-EU1",
+     "raw_value": "100001101001110100011000110000111100011101"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211383,
+    "utc": "2026/12/01 10:42:45",
+    "svid": "09"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "aaaaad2d630f0a0"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010001000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Saint Kitts and Nevis (Federation of)",
+     "raw_value": 341
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "EPIRB - Maritime User Protocol",
+     "raw_value": "010"
+    },
+    "truncated_mmsi": {
+     "name": "6-digit MMSI",
+     "value": "RSP-EU",
+     "raw_value": "101010110100101101011000110000111100"
+    },
+    "specific_beacon_number": {
+     "name": "Specific Beacon Number",
+     "value": "4",
+     "raw_value": "001010"
+    },
+    "spare": {
+     "name": "Spare",
+     "raw_value": "00"
+    },
+    "auxiliary_device_type": {
+     "name": "Auxiliary Radio-Location Device Type(s)",
+     "value": "No Auxiliary radio-locating device",
+     "raw_value": "00"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211403,
+    "utc": "2026/12/01 10:43:05",
+    "svid": "06"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a0434ceb630f190"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010001000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Norway",
+     "raw_value": 258
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SBG-EU2",
+     "raw_value": "110100110011101011011000110000111100011001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211407,
+    "utc": "2026/12/01 10:43:09",
+    "svid": "09"
+   },
+   "rlm_id": {
+    "name": "RLM Identifier",
+    "value": "SHORT_RLM",
+    "raw_value": 0
+   },
+   "beacon_id": {
+    "name": "Beacon ID",
+    "raw_value": "a0434ceb630f190"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "TEST_SERVICE",
+    "raw_value": "1111"
+   },
+   "rlm_params": {
+    "name": "SRL Parameters",
+    "raw_value": "0010001000000010"
+   },
+   "parity": {
+    "name": "Parity",
+    "value": "OK",
+    "raw_value": "0"
+   },
+   "beacon_id_parsing_subblock": {
+    "protocol_flag": {
+     "name": "Protocol Type",
+     "value": "User or user-location protocols",
+     "raw_value": 1
+    },
+    "country_code": {
+     "name": "Country Code",
+     "value": "Norway",
+     "raw_value": 258
+    },
+    "protocol_code": {
+     "name": "Protocol Code",
+     "value": "Orbitography Protocol",
+     "raw_value": "000"
+    },
+    "beacon_id_text": {
+     "name": "Orbitography Beacon ID",
+     "value": "SBG-EU2",
+     "raw_value": "110100110011101011011000110000111100011001"
+    },
+    "trail_bits": {
+     "name": "Four Zeros",
+     "raw_value": "0000"
+    }
+   }
+  }
+ ],
+ "ewss": [
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205315,
+    "utc": "2026/12/01 09:01:37",
+    "svid": "34"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205315,
+    "utc": "2026/12/01 09:01:37",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205331,
+    "utc": "2026/12/01 09:01:53",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "8941cd82a1e06105bdff8105c1b0000000000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2507302a1"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Update",
+     "raw_value": "10"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "SECURITY - Special forces attack",
+     "raw_value": "1100110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:12",
+     "raw_value": "0 00001010100001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "between 12 and 24 hours",
+     "raw_value": "11"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00011"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.593042,
+     "raw_value": "1011110111111111"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.437847,
+     "raw_value": "10000001000001011"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 27.035,
+     "raw_value": "10000"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 10.933,
+     "raw_value": "01101"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 0.0,
+     "raw_value": "100000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.593042,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.437847,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 27.035,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 10.933,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205331,
+    "utc": "2026/12/01 09:01:53",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "8941cd82a1e06105bdff8105c1b0000000000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2507302a1"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Update",
+     "raw_value": "10"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "SECURITY - Special forces attack",
+     "raw_value": "1100110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:12",
+     "raw_value": "0 00001010100001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "between 12 and 24 hours",
+     "raw_value": "11"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00011"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.593042,
+     "raw_value": "1011110111111111"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.437847,
+     "raw_value": "10000001000001011"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 27.035,
+     "raw_value": "10000"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 10.933,
+     "raw_value": "01101"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 0.0,
+     "raw_value": "100000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.593042,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.437847,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 27.035,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 10.933,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205347,
+    "utc": "2026/12/01 09:02:09",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941b183cd202005bdf480fc0403081200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506c03cd"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "SAFETY - Bomb/ammunition discovery",
+     "raw_value": "1011000"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 16:12",
+     "raw_value": "0 00001111001101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.562829,
+     "raw_value": "1011110111110100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.385661,
+     "raw_value": "10000000111111000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 0.292,
+     "raw_value": "00001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 0.216,
+     "raw_value": "00000"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -73.125,
+     "raw_value": "000110"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 010000001001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.563516,
+      "raw_value": "010"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.385661,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 0.283,
+      "raw_value": "001"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 0.189,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205351,
+    "utc": "2026/12/01 09:02:13",
+    "svid": "34"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941b183cd202005bdf480fc0403081200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506c03cd"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "SAFETY - Bomb/ammunition discovery",
+     "raw_value": "1011000"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 16:12",
+     "raw_value": "0 00001111001101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.562829,
+     "raw_value": "1011110111110100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.385661,
+     "raw_value": "10000000111111000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 0.292,
+     "raw_value": "00001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 0.216,
+     "raw_value": "00000"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -73.125,
+     "raw_value": "000110"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 010000001001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.563516,
+      "raw_value": "010"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.385661,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 0.283,
+      "raw_value": "001"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 0.189,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205387,
+    "utc": "2026/12/01 09:02:49",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494167836a202005bebc84cd5a93800000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "25059836a"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "HEALTH - Pandemic",
+     "raw_value": "0110011"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:33",
+     "raw_value": "0 00001101101010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.112154,
+     "raw_value": "1011111010111100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 6.752523,
+     "raw_value": "10000100110011010"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 19.6875,
+     "raw_value": "100111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.112154,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 6.752523,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 165.324,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205387,
+    "utc": "2026/12/01 09:02:49",
+    "svid": "34"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494167836a202005bebc84cd5a93800000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "25059836a"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "HEALTH - Pandemic",
+     "raw_value": "0110011"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:33",
+     "raw_value": "0 00001101101010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.112154,
+     "raw_value": "1011111010111100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 6.752523,
+     "raw_value": "10000100110011010"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 19.6875,
+     "raw_value": "100111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.112154,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 6.752523,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 165.324,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205387,
+    "utc": "2026/12/01 09:02:49",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d84ad035b200005be4585682500470080000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3612b035b"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Factory accident",
+     "raw_value": "1010110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:18",
+     "raw_value": "0 00001101011011"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.785306,
+     "raw_value": "1011111001000101"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 7.60397,
+     "raw_value": "10000101011010000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 3.269,
+     "raw_value": "01001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 2.418,
+     "raw_value": "01000"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -90.0,
+     "raw_value": "000000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Secondary ellipse definition",
+     "raw_value": "10 001110000000010"
+    },
+    "settings_subblock": {
+     "secondary_lat": {
+      "name": "Secondary ellipse centre latitude [deg]",
+      "value": 43.785306,
+      "raw_value": "00 00000"
+     },
+     "secondary_lon": {
+      "name": "Secondary ellipse centre longitude [deg]",
+      "value": 7.60397,
+      "raw_value": "00 00000"
+     },
+     "secondary_semi_major": {
+      "name": "Secondary ellipse semi-major axis [km]",
+      "value": 6.539,
+      "raw_value": "111"
+     },
+     "secondary_semi_minor": {
+      "name": "Secondary ellipse semi-minor axis [km]",
+      "value": 4.835,
+      "raw_value": "111"
+     },
+     "secondary_azimuth": {
+      "name": "Secondary ellipse azimuth from East to North [deg]",
+      "value": -90.0,
+      "raw_value": "00000"
+     },
+     "secondary_instruction": {
+      "name": "Secondary ellipse instruction",
+      "value": "Prepare emergency food and relief material: Check and restock your equipment and supplies of water, food, medicine, cash and batteries.",
+      "raw_value": "00010"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205387,
+    "utc": "2026/12/01 09:02:49",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494167836a202005bebc84cd5a93800000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "25059836a"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "HEALTH - Pandemic",
+     "raw_value": "0110011"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:33",
+     "raw_value": "0 00001101101010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.112154,
+     "raw_value": "1011111010111100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 6.752523,
+     "raw_value": "10000100110011010"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 19.6875,
+     "raw_value": "100111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.112154,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 6.752523,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 165.324,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205403,
+    "utc": "2026/12/01 09:03:05",
+    "svid": "34"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d84ad035b200005be4585682500470080000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3612b035b"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Factory accident",
+     "raw_value": "1010110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:18",
+     "raw_value": "0 00001101011011"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.785306,
+     "raw_value": "1011111001000101"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 7.60397,
+     "raw_value": "10000101011010000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 3.269,
+     "raw_value": "01001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 2.418,
+     "raw_value": "01000"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -90.0,
+     "raw_value": "000000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Secondary ellipse definition",
+     "raw_value": "10 001110000000010"
+    },
+    "settings_subblock": {
+     "secondary_lat": {
+      "name": "Secondary ellipse centre latitude [deg]",
+      "value": 43.785306,
+      "raw_value": "00 00000"
+     },
+     "secondary_lon": {
+      "name": "Secondary ellipse centre longitude [deg]",
+      "value": 7.60397,
+      "raw_value": "00 00000"
+     },
+     "secondary_semi_major": {
+      "name": "Secondary ellipse semi-major axis [km]",
+      "value": 6.539,
+      "raw_value": "111"
+     },
+     "secondary_semi_minor": {
+      "name": "Secondary ellipse semi-minor axis [km]",
+      "value": 4.835,
+      "raw_value": "111"
+     },
+     "secondary_azimuth": {
+      "name": "Secondary ellipse azimuth from East to North [deg]",
+      "value": -90.0,
+      "raw_value": "00000"
+     },
+     "secondary_instruction": {
+      "name": "Secondary ellipse instruction",
+      "value": "Prepare emergency food and relief material: Check and restock your equipment and supplies of water, food, medicine, cash and batteries.",
+      "raw_value": "00010"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205443,
+    "utc": "2026/12/01 09:03:45",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941dc8296200005be04810639c8004200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250770296"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Road traffic incident",
+     "raw_value": "1101110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:01",
+     "raw_value": "0 00001010010110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.606775,
+     "raw_value": "1011111000000100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.440593,
+     "raw_value": "10000001000001100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -45.0,
+     "raw_value": "010000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000100001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.606775,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.440593,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 14.303,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205447,
+    "utc": "2026/12/01 09:03:49",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d84318361202005bf8a859ada75005000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610c0361"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "FIRE \u2013 Conflagration",
+     "raw_value": "0011000"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:24",
+     "raw_value": "0 00001101100001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.677958,
+     "raw_value": "1011111110001010"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 7.881377,
+     "raw_value": "10000101100110101"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 28.125,
+     "raw_value": "101010"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.677958,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 7.881377,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 66.855,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205447,
+    "utc": "2026/12/01 09:03:49",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d84318361202005bf8a859ada75005000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610c0361"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "FIRE \u2013 Conflagration",
+     "raw_value": "0011000"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:24",
+     "raw_value": "0 00001101100001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.677958,
+     "raw_value": "1011111110001010"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 7.881377,
+     "raw_value": "10000101100110101"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 28.125,
+     "raw_value": "101010"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.677958,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 7.881377,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 66.855,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205459,
+    "utc": "2026/12/01 09:04:01",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941a48291202005bdde810445c6005800000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250690291"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "MET - Tropical cyclone (typhoon)",
+     "raw_value": "1010010"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 10:56",
+     "raw_value": "0 00001010010001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.502403,
+     "raw_value": "1011110111011110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.429607,
+     "raw_value": "10000001000001000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 36.559,
+     "raw_value": "10001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -56.25,
+     "raw_value": "001100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101100000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.502403,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.429607,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 30.607,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205463,
+    "utc": "2026/12/01 09:04:05",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941d882a3202005bea581435694806000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2507602a3"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Nautical disaster/Maritime/Marine Security",
+     "raw_value": "1101100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:14",
+     "raw_value": "0 00001010100011"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.048981,
+     "raw_value": "1011111010100101"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.775679,
+     "raw_value": "10000001010000110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 25.3125,
+     "raw_value": "101001"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000110000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.048981,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.775679,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 98.369,
+      "raw_value": "110"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205463,
+    "utc": "2026/12/01 09:04:05",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941d882a3202005bea581435694806000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2507602a3"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Nautical disaster/Maritime/Marine Security",
+     "raw_value": "1101100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:14",
+     "raw_value": "0 00001010100011"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.048981,
+     "raw_value": "1011111010100101"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.775679,
+     "raw_value": "10000001010000110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 25.3125,
+     "raw_value": "101001"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000110000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.048981,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.775679,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 98.369,
+      "raw_value": "110"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205475,
+    "utc": "2026/12/01 09:04:17",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494167836a202005bebc84cd5a93800000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "25059836a"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "HEALTH - Pandemic",
+     "raw_value": "0110011"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 14:33",
+     "raw_value": "0 00001101101010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.112154,
+     "raw_value": "1011111010111100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 6.752523,
+     "raw_value": "10000100110011010"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 19.6875,
+     "raw_value": "100111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.112154,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 6.752523,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 165.324,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205567,
+    "utc": "2026/12/01 09:05:49",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941aa830e200005bdfe8137da8e03d000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506a830e"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Explosive ordnance disposal",
+     "raw_value": "1010101"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:01",
+     "raw_value": "0 00001100001110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.590295,
+     "raw_value": "1011110111111110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.712507,
+     "raw_value": "10000001001101111"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000111101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.590295,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.71491,
+      "raw_value": "111"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205567,
+    "utc": "2026/12/01 09:05:49",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941aa830e200005bdfe8137da8e03d000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506a830e"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Explosive ordnance disposal",
+     "raw_value": "1010101"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:01",
+     "raw_value": "0 00001100001110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.590295,
+     "raw_value": "1011110111111110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.712507,
+     "raw_value": "10000001001101111"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000111101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.590295,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.71491,
+      "raw_value": "111"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205567,
+    "utc": "2026/12/01 09:05:49",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941aa830e200005bdfe8137da8e03d000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506a830e"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Explosive ordnance disposal",
+     "raw_value": "1010101"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:01",
+     "raw_value": "0 00001100001110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.590295,
+     "raw_value": "1011110111111110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.712507,
+     "raw_value": "10000001001101111"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000111101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.590295,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.71491,
+      "raw_value": "111"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205567,
+    "utc": "2026/12/01 09:05:49",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205583,
+    "utc": "2026/12/01 09:06:05",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941dc8296200005be04810639c8004200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250770296"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Road traffic incident",
+     "raw_value": "1101110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:01",
+     "raw_value": "0 00001010010110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.606775,
+     "raw_value": "1011111000000100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.440593,
+     "raw_value": "10000001000001100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -45.0,
+     "raw_value": "010000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000100001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.606775,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.440593,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 14.303,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205583,
+    "utc": "2026/12/01 09:06:05",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205583,
+    "utc": "2026/12/01 09:06:05",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205583,
+    "utc": "2026/12/01 09:06:05",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941aa830e200005bdfe8137da8e03d000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2506a830e"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "RESCUE - Explosive ordnance disposal",
+     "raw_value": "1010101"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:01",
+     "raw_value": "0 00001100001110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.590295,
+     "raw_value": "1011110111111110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.712507,
+     "raw_value": "10000001001101111"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 165.324,
+     "raw_value": "10110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 90.407,
+     "raw_value": "10100"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000111101000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.590295,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.71491,
+      "raw_value": "111"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 138.406,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 90.407,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205599,
+    "utc": "2026/12/01 09:06:21",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941a48291202005bdde810445c6005800000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250690291"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "MET - Tropical cyclone (typhoon)",
+     "raw_value": "1010010"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 10:56",
+     "raw_value": "0 00001010010001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.502403,
+     "raw_value": "1011110111011110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.429607,
+     "raw_value": "10000001000001000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 36.559,
+     "raw_value": "10001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -56.25,
+     "raw_value": "001100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101100000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.502403,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.429607,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 30.607,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205599,
+    "utc": "2026/12/01 09:06:21",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941dc8296200005be04810639c8004200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250770296"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Road traffic incident",
+     "raw_value": "1101110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:01",
+     "raw_value": "0 00001010010110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.606775,
+     "raw_value": "1011111000000100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.440593,
+     "raw_value": "10000001000001100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -45.0,
+     "raw_value": "010000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000100001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.606775,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.440593,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 14.303,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205599,
+    "utc": "2026/12/01 09:06:21",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941dc8296200005be04810639c8004200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250770296"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Road traffic incident",
+     "raw_value": "1101110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:01",
+     "raw_value": "0 00001010010110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.606775,
+     "raw_value": "1011111000000100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.440593,
+     "raw_value": "10000001000001100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -45.0,
+     "raw_value": "010000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000100001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.606775,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.440593,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 14.303,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205599,
+    "utc": "2026/12/01 09:06:21",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "494173031d200005bde88116566e104e00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2505c831d"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "INFRASTRUCTURE - Outage of IT systems",
+     "raw_value": "0111001"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Severe - Significant threat to life or property",
+     "raw_value": "10"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 13:16",
+     "raw_value": "0 00001100011101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.52987,
+     "raw_value": "1011110111101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.528485,
+     "raw_value": "10000001000101100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 122.255,
+     "raw_value": "10101"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 66.855,
+     "raw_value": "10011"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -11.25,
+     "raw_value": "011100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 100000100111000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.531243,
+      "raw_value": "100"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.528485,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 106.331,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 51.616,
+      "raw_value": "111"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205615,
+    "utc": "2026/12/01 09:06:37",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "c941cd82a1e06105bdff8105c1b0000000000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "2507302a1"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "All Clear",
+     "raw_value": "11"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "SECURITY - Special forces attack",
+     "raw_value": "1100110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:12",
+     "raw_value": "0 00001010100001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "between 12 and 24 hours",
+     "raw_value": "11"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00011"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.593042,
+     "raw_value": "1011110111111111"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.437847,
+     "raw_value": "10000001000001011"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 27.035,
+     "raw_value": "10000"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 10.933,
+     "raw_value": "01101"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": 0.0,
+     "raw_value": "100000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000000000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.593042,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.437847,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 27.035,
+      "raw_value": "000"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 10.933,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205615,
+    "utc": "2026/12/01 09:06:37",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941a48291202005bdde810445c6005800000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250690291"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "MET - Tropical cyclone (typhoon)",
+     "raw_value": "1010010"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 10:56",
+     "raw_value": "0 00001010010001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.502403,
+     "raw_value": "1011110111011110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.429607,
+     "raw_value": "10000001000001000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 36.559,
+     "raw_value": "10001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -56.25,
+     "raw_value": "001100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101100000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.502403,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.429607,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 30.607,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205615,
+    "utc": "2026/12/01 09:06:37",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941dc8296200005be04810639c8004200000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250770296"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "TRANSPORT - Road traffic incident",
+     "raw_value": "1101110"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 11:01",
+     "raw_value": "0 00001010010110"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.606775,
+     "raw_value": "1011111000000100"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.440593,
+     "raw_value": "10000001000001100"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -45.0,
+     "raw_value": "010000"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000100001000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.606775,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.440593,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 14.303,
+      "raw_value": "001"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205615,
+    "utc": "2026/12/01 09:06:37",
+    "svid": "36"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941a48291202005bdde810445c6005800000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250690291"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "MET - Tropical cyclone (typhoon)",
+     "raw_value": "1010010"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 10:56",
+     "raw_value": "0 00001010010001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.502403,
+     "raw_value": "1011110111011110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.429607,
+     "raw_value": "10000001000001000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 36.559,
+     "raw_value": "10001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -56.25,
+     "raw_value": "001100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101100000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.502403,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.429607,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 30.607,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 205631,
+    "utc": "2026/12/01 09:06:53",
+    "svid": "28"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4941a48291202005bdde810445c6005800000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "250690291"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "France",
+     "raw_value": "001001010"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 2",
+     "raw_value": "00001"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "MET - Tropical cyclone (typhoon)",
+     "raw_value": "1010010"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/11/30 10:56",
+     "raw_value": "0 00001010010001"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00001"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "00000"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 43.502403,
+     "raw_value": "1011110111011110"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 1.429607,
+     "raw_value": "10000001000001000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 36.559,
+     "raw_value": "10001"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 14.784,
+     "raw_value": "01110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -56.25,
+     "raw_value": "001100"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000000101100000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 43.502403,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 1.429607,
+      "raw_value": "000"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 30.607,
+      "raw_value": "101"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 12.858,
+      "raw_value": "100"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211361,
+    "utc": "2026/12/01 10:42:23",
+    "svid": "05"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "0d840987fa234d05bf2886572d4f95aa00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610207fa"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Test",
+     "raw_value": "00"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "CBRNE - Biological hazard",
+     "raw_value": "0000100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 10:01",
+     "raw_value": "0 00011111111010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "11010"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01101"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.408789,
+     "raw_value": "1011111100101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.916847,
+     "raw_value": "10000110010101110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 5.979,
+     "raw_value": "01011"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 4.421,
+     "raw_value": "01010"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -2.8125,
+     "raw_value": "011111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 101011010101000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.410506,
+      "raw_value": "101"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.917877,
+      "raw_value": "011"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 5.589,
+      "raw_value": "010"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 3.701,
+      "raw_value": "101"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211361,
+    "utc": "2026/12/01 10:42:23",
+    "svid": "06"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "0d840987fa234d05bf2886572d4f95aa00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610207fa"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Test",
+     "raw_value": "00"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "CBRNE - Biological hazard",
+     "raw_value": "0000100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 10:01",
+     "raw_value": "0 00011111111010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "11010"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01101"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.408789,
+     "raw_value": "1011111100101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.916847,
+     "raw_value": "10000110010101110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 5.979,
+     "raw_value": "01011"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 4.421,
+     "raw_value": "01010"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -2.8125,
+     "raw_value": "011111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 101011010101000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.410506,
+      "raw_value": "101"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.917877,
+      "raw_value": "011"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 5.589,
+      "raw_value": "010"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 3.701,
+      "raw_value": "101"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211361,
+    "utc": "2026/12/01 10:42:23",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "0d840987fa234d05bf2886572d4f95aa00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610207fa"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Test",
+     "raw_value": "00"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "CBRNE - Biological hazard",
+     "raw_value": "0000100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 10:01",
+     "raw_value": "0 00011111111010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "11010"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01101"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.408789,
+     "raw_value": "1011111100101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.916847,
+     "raw_value": "10000110010101110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 5.979,
+     "raw_value": "01011"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 4.421,
+     "raw_value": "01010"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -2.8125,
+     "raw_value": "011111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 101011010101000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.410506,
+      "raw_value": "101"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.917877,
+      "raw_value": "011"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 5.589,
+      "raw_value": "010"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 3.701,
+      "raw_value": "101"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211377,
+    "utc": "2026/12/01 10:42:39",
+    "svid": "06"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d843888ad20c905bf27865c1ccf026000000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610e08ad"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "FIRE - Fumes",
+     "raw_value": "0011100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 13:00",
+     "raw_value": "0 00100010101101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00110"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01001"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.406043,
+     "raw_value": "1011111100100111"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.944313,
+     "raw_value": "10000110010111000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 1.788,
+     "raw_value": "00111"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 1.322,
+     "raw_value": "00110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -5.625,
+     "raw_value": "011110"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000100110000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.406043,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.945686,
+      "raw_value": "100"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 1.439,
+      "raw_value": "110"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 1.322,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211377,
+    "utc": "2026/12/01 10:42:39",
+    "svid": "31"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "4d843888ad20c905bf27865c1ccf026000000001"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610e08ad"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Alert",
+     "raw_value": "01"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "FIRE - Fumes",
+     "raw_value": "0011100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Moderate - possible threat to life or property",
+     "raw_value": "01"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 13:00",
+     "raw_value": "0 00100010101101"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "00110"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01001"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.406043,
+     "raw_value": "1011111100100111"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.944313,
+     "raw_value": "10000110010111000"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 1.788,
+     "raw_value": "00111"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 1.322,
+     "raw_value": "00110"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -5.625,
+     "raw_value": "011110"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 000100110000000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.406043,
+      "raw_value": "000"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.945686,
+      "raw_value": "100"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 1.439,
+      "raw_value": "110"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 1.322,
+      "raw_value": "000"
+     }
+    }
+   }
+  },
+  {
+   "metadata": {
+    "wn": 2447,
+    "tow": 211391,
+    "utc": "2026/12/01 10:42:53",
+    "svid": "09"
+   },
+   "message_code": {
+    "name": "Message Code",
+    "value": "EWSS",
+    "raw_value": "0101"
+   },
+   "ewss_data": {
+    "name": "EWSS Data",
+    "raw_value": "0d840987fa234d05bf2886572d4f95aa00000000"
+   },
+   "format": {
+    "name": "Format",
+    "value": "Transmitted on 2026/12/01"
+   },
+   "camf_subblock": {
+    "alert_id": {
+     "name": "Alert ID",
+     "raw_value": "3610207fa"
+    },
+    "type": {
+     "name": "Message Type",
+     "value": "Test",
+     "raw_value": "00"
+    },
+    "country": {
+     "name": "Country/Region",
+     "value": "Italy",
+     "raw_value": "001101100"
+    },
+    "provider": {
+     "name": "Provider",
+     "value": "Provider 5",
+     "raw_value": "00100"
+    },
+    "hazard": {
+     "name": "Hazard",
+     "value": "CBRNE - Biological hazard",
+     "raw_value": "0000100"
+    },
+    "severity": {
+     "name": "Severity",
+     "value": "Extreme - Extraordinary threat to life or property",
+     "raw_value": "11"
+    },
+    "onset": {
+     "name": "Hazard Onset (UTC)",
+     "value": "2026/12/01 10:01",
+     "raw_value": "0 00011111111010"
+    },
+    "duration": {
+     "name": "Hazard Duration",
+     "value": "Unknown",
+     "raw_value": "00"
+    },
+    "library": {
+     "name": "Instruction Library",
+     "value": "Country/region library",
+     "raw_value": "1"
+    },
+    "library_version": {
+     "name": "Library Version",
+     "value": 1,
+     "raw_value": "000"
+    },
+    "instruction_a": {
+     "name": "Instruction A",
+     "value": "Defined by the country/region library",
+     "raw_value": "11010"
+    },
+    "instruction_b": {
+     "name": "Instruction B",
+     "value": "Defined by the country/region library",
+     "raw_value": "01101"
+    },
+    "lat": {
+     "name": "Centre latitude [deg]",
+     "value": 44.408789,
+     "raw_value": "1011111100101000"
+    },
+    "lon": {
+     "name": "Centre longitude [deg]",
+     "value": 8.916847,
+     "raw_value": "10000110010101110"
+    },
+    "semi_major": {
+     "name": "Semi-major axis [km]",
+     "value": 5.979,
+     "raw_value": "01011"
+    },
+    "semi_minor": {
+     "name": "Semi-minor axis [km]",
+     "value": 4.421,
+     "raw_value": "01010"
+    },
+    "azimuth": {
+     "name": "Azimuth from East to North [deg]",
+     "value": -2.8125,
+     "raw_value": "011111"
+    },
+    "settings_type": {
+     "name": "Specific Settings",
+     "value": "Improved resolution of main ellipse",
+     "raw_value": "00 101011010101000"
+    },
+    "settings_subblock": {
+     "refined_lat": {
+      "name": "Refined centre latitude [deg]",
+      "value": 44.410506,
+      "raw_value": "101"
+     },
+     "refined_lon": {
+      "name": "Refined centre longitude [deg]",
+      "value": 8.917877,
+      "raw_value": "011"
+     },
+     "refined_semi_major": {
+      "name": "Refined semi-major axis [km]",
+      "value": 5.589,
+      "raw_value": "010"
+     },
+     "refined_semi_minor": {
+      "name": "Refined semi-minor axis [km]",
+      "value": 3.701,
+      "raw_value": "101"
+     }
+    }
+   }
+  }
+ ]
+}

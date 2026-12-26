@@ -1,17 +1,20 @@
 import json
+import sys
 import numpy as np
 import matplotlib.pyplot as plt
 
-from auxiliar_plot import plot_heatmat_mgs_offset
+from auxiliar_plot import ALL_GAL_SATS, is_strange, load_messages, parse_input_file, plot_heatmat_mgs_offset
 
-FILENAME = "./raw_data/sept100.json"
-#FILENAME = "./ENC25_DATA/ENC25_sar_3_months.json"
-
-MAX_GAL_SATS = 36
 IGNORE_TRAIL_BITS = True
 PLOT_MISC = False
 
-ALL_GAL_SATS = np.arange(1, MAX_GAL_SATS+1)
+# Order of the reference beacons in the plots, the ones not listed go after them
+REF_BEACON_ORDER = ['MSP-EU4', 'LNC-EU5', 'REU-EU7', 'SON-EU6', 'SMR-EU3', 'TLS-EU1', 'SBG-EU2', 'KLN-EU8', 'V?????E']
+
+def sort_reference_beacons(orbitography_by_reference_beacon: dict) -> dict:
+    order = [name for name in REF_BEACON_ORDER if name in orbitography_by_reference_beacon]
+    order += sorted(name for name in orbitography_by_reference_beacon if name not in REF_BEACON_ORDER)
+    return {name: orbitography_by_reference_beacon[name] for name in order}
 
 def plot_messages_for_each_satellite(orbitography_by_svid):
     if not PLOT_MISC:
@@ -111,10 +114,8 @@ def plot_messages_by_reference_beacon(orbitography_by_reference_beacon: dict):
     plt.ylabel('Reference Beacons', fontsize=12)
     plt.xlabel('Time of Week', fontsize=12)
 
-    ref_beacon_order = ['MSP-EU4', 'LNC-EU5', 'REU-EU7', 'SON-EU6', 'SMR-EU3', 'TLS-EU1', 'SBG-EU2', 'KLN-EU8', 'V?????E']
-    sorted_dict = {}
-    for ref_beacon_name in reversed(ref_beacon_order):
-        sorted_dict[ref_beacon_name] = orbitography_by_reference_beacon[ref_beacon_name]
+    # The first beacon of the order goes on top
+    sorted_dict = dict(reversed(sort_reference_beacons(orbitography_by_reference_beacon).items()))
     y_values = range(len(sorted_dict))
     y_names = sorted_dict.keys()
     for msgs_dict, y_value in zip(sorted_dict.values(), y_values):
@@ -132,10 +133,13 @@ if __name__== '__main__':
     orbitography_by_reference_beacon: dict[str, dict[str, list]] = {}
     country_of_ref_beacon = {}
 
-    with open(FILENAME, 'r') as fd:
-        all_sar_json = json.load(fd)
+    in_file = parse_input_file("Orbitography Protocol messages by satellite and reference beacon")
+    sar_messages, _ = load_messages(in_file)
 
-    for sar_message in all_sar_json:
+    for sar_message in sar_messages:
+
+        if is_strange(sar_message):
+            continue
 
         if sar_message['beacon_id_parsing_subblock']['protocol_code']['value'] == 'Orbitography Protocol':
             
@@ -158,17 +162,21 @@ if __name__== '__main__':
             orbitography_by_reference_beacon[reference_beacon]['svid'].append(svid)
             orbitography_by_reference_beacon[reference_beacon]['tow'].append(tow)
 
+    if not orbitography_by_reference_beacon:
+        sys.exit("There are no Orbitography Protocol messages")
+
     plot_messages_for_each_satellite(orbitography_by_svid)
     plot_messages_for_each_satellite_and_ref_beacon(orbitography_by_reference_beacon, country_of_ref_beacon)
     plot_total_messages_for_each_satellite(orbitography_by_svid)
     plot_total_messages_for_each_satellite_and_ref_beacon(orbitography_by_reference_beacon, country_of_ref_beacon)
     plot_messages_by_reference_beacon(orbitography_by_reference_beacon)
-    plot_heatmat_mgs_offset([ref_beacon["tow"] for ref_beacon in orbitography_by_reference_beacon.values()],
-                            len(orbitography_by_reference_beacon),
-                            orbitography_by_reference_beacon,
+    sorted_reference_beacons = sort_reference_beacons(orbitography_by_reference_beacon)
+    plot_heatmat_mgs_offset([ref_beacon["tow"] for ref_beacon in sorted_reference_beacons.values()],
+                            len(sorted_reference_beacons),
+                            list(sorted_reference_beacons),
                             "Reference beacons",
                             "Orbitography message transmission time in 60 seconds modulus by reference beacon",
-                            "Caption")
+                            f"Caption: rows normalised to the most frequent second of each reference beacon. {in_file}")
 
     # for ref_beacon_name, ref_beacon_msgs in orbitography_by_reference_beacon.items():
     #     country = country_of_ref_beacon[ref_beacon_name]

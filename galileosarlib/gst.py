@@ -1,22 +1,5 @@
-from enum import IntEnum, Enum
-from typing import Union
 from datetime import datetime, timedelta
-
 from bitstring import BitArray
-
-
-class RLM(IntEnum):
-    SHORT_RLM = 0
-    LONG_RLM = 1
-
-class MESSAGE_CODES(Enum):
-    ACK_SERVICE     = '0001'
-    TEST_SERVICE    = '1111'
-    SPARE           = 'spare'
-    @classmethod
-    def _missing_(cls, value):
-        return cls.SPARE
-
 
 LEN_GST = 32
 LEN_WN = 12
@@ -25,6 +8,10 @@ LEN_TOW = 20
 WN_MODULO = 4096
 MAX_TOW = 604799
 MIN_TOW = 0
+SECONDS_PER_WEEK = MAX_TOW+1
+
+GPS_EPOCH = datetime(1980, 1, 6, 0, 0, 0)
+GALILEO_EPOCH = datetime(1999, 8, 22, 0, 0, 0)
 
 
 class GST:
@@ -43,10 +30,19 @@ class GST:
             self.wn = kwargs.get('wn', 0)
             self.tow = kwargs.get('tow', 0)
 
-            if self.tow < 0:
+            if self.tow < MIN_TOW or self.tow > MAX_TOW:
                 q, r = divmod(self.tow, MAX_TOW+1)
                 self.wn += q
                 self.tow = r
+
+    @staticmethod
+    def from_utc_timestamp(utc_timestamp) -> 'GST':
+        date_utc = datetime.utcfromtimestamp(utc_timestamp)
+        delta_s_utc = (date_utc - GALILEO_EPOCH).total_seconds()
+        delta_s_gnss = delta_s_utc + 18  # leap seconds
+        wn = int(delta_s_gnss // SECONDS_PER_WEEK)
+        tow = int(delta_s_gnss % SECONDS_PER_WEEK)
+        return GST(wn=wn, tow=tow)
 
     def __str__(self):
         return f"{self.wn} {self.tow}"
@@ -56,7 +52,7 @@ class GST:
     def __bool__(self):
         return self.initialized
 
-    def __eq__(self, other: Union['GST', BitArray, int]):
+    def __eq__(self, other: 'GST | BitArray | int'):
 
         if not self.initialized and not other.initialized:
             return True
@@ -67,29 +63,29 @@ class GST:
             other = GST(tow=other)
         return self.int == other.int
 
-    def __lt__(self, other: Union['GST', BitArray, int]):
+    def __lt__(self, other: 'GST | BitArray | int'):
         if isinstance(other, int):
             other = GST(tow=other)
         return self.int < other.int
 
-    def __le__(self, other: Union['GST', BitArray, int]):
+    def __le__(self, other: 'GST | BitArray | int'):
         if isinstance(other, int):
             other = GST(tow=other)
         return self.int <= other.int
 
-    def __gt__(self, other: Union['GST', BitArray, int]):
+    def __gt__(self, other: 'GST | BitArray | int'):
         if isinstance(other, int):
             other = GST(tow=other)
         return self.int > other.int
 
-    def __ge__(self, other: Union['GST', BitArray, int]):
+    def __ge__(self, other: 'GST | BitArray | int'):
         if isinstance(other, int):
             other = GST(tow=other)
         return self.int >= other.int
 
     ### Addition ###
 
-    def __add__(self, other: Union[int, 'GST']) -> 'GST':
+    def __add__(self, other: 'int | GST') -> 'GST':
         if isinstance(other, int):
             tow = self.tow + other
             wn = self.wn
@@ -108,7 +104,7 @@ class GST:
 
     ### Subtraction ###
 
-    def __sub__(self, other: Union[int, 'GST']) -> 'GST':
+    def __sub__(self, other: 'int | GST') -> 'GST':
         if isinstance(other, int):
             tow = self.tow - other
             wn = self.wn
@@ -152,11 +148,13 @@ class GST:
     @property
     def total_seconds(self):
         return (self.wn * (MAX_TOW+1)) + self.tow
-    
+
     @property
     def utc(self) -> datetime:
-        GPS_START = datetime(1980,1,6)
         UTC_LEAP_SECONDS = 18
-        utc_time = GPS_START + timedelta(weeks=self.wn, seconds=self.tow-UTC_LEAP_SECONDS)
-        return utc_time
+        return GPS_EPOCH + timedelta(weeks=self.wn, seconds=self.tow-UTC_LEAP_SECONDS)
+
+    @property
+    def subframe(self):
+        return GST(wn=self.wn, tow=self.tow - self.tow % 30)
 

@@ -1,21 +1,4 @@
 
-def print_sar_message(sar_message: dict, tab='\t'):
-    for key, block in sar_message.items():
-        if key == 'metadata':
-            print(f"{block['utc']} - {block['wn']} {block['tow']} - SVID {block['svid']}")
-        else:
-            try:
-                if 'subblock' in key:
-                    print_sar_message(block, tab+'\t')
-                elif 'value' in block and 'raw_value' in block:
-                    print(f"{tab}{block['name']}: {block['value']} ({block['raw_value']})")
-                elif 'raw_value' in block:
-                    print(f"{tab}{block['name']}: {block['raw_value']}")
-                elif 'value' in block:
-                    print(f"{tab}{block['name']}: {block['value']}")
-            except Exception:
-                print(f"{tab}{key}: None")
-
 BASE_SAR_MESSAGE = {
     'metadata' : {},
     'rlm_id': {
@@ -30,7 +13,20 @@ BASE_SAR_MESSAGE = {
     'rlm_params': {
         'name': 'SRL Parameters',
     },
+    'parity': {
+        'name': 'Parity',
+    },
     'beacon_id_parsing_subblock': None,
+}
+
+BASE_EWSS_MESSAGE = {
+    'metadata' : {},
+    'message_code': {
+        'name': 'Message Code',
+    },
+    'ewss_data': {
+        'name': 'EWSS Data',
+    },
 }
 
 BASE_BEACON_ID = {
@@ -80,6 +76,38 @@ RLS_LOCATION_PROTOCOL = {
     },
     'lon': {
         'name': 'Lon',
+    },
+}
+
+SGB_PROTOCOL = {
+    'tac': {
+        'name': 'C/S TAC',
+    },
+    'tac_subblock': {
+        'manufacturer': {
+            'name': 'Manufacturer',
+        },
+        'model_name': {
+            'name': 'Model',
+        },
+        'last_rev_date': {
+            'name': 'Last rev. Date',
+        },
+        'navigation': {
+            'name': 'Nav Info',
+        },
+    },
+    'serial_num': {
+        'name': 'Serial Number',
+    },
+    'test_protocol': {
+        'name': 'Test Protocol Flag',
+    },
+    'vessel_id_type': {
+        'name': 'Aircraft/Vessel ID Type',
+    },
+    'vessel_id_start': {
+        'name': 'Aircraft/Vessel ID (first 12 bits)',
     },
 }
 

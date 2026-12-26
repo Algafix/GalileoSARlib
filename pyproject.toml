@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "galileosarlib"
+version = "0.2.0"
+description = "Galileo SAR return link and EWSS messages from the E1-B I/NAV pages"
+requires-python = ">=3.11"
+dependencies = ["bitstring>=4.3,<5"]
+
+[project.optional-dependencies]
+plots = ["numpy", "matplotlib"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+galileosar = "galileosarlib.cli:main"
+
+[tool.setuptools]
+packages = ["galileosarlib"]
+
+[tool.setuptools.package-data]
+galileosarlib = ["tables/*.json"]

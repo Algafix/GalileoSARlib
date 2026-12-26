@@ -1,94 +1,58 @@
-import json
+#
+# Transmission time of the messages in the SAR/EWSS field, by type of message:
+# EWSS, SAR spare message codes, and SAR Test/Acknowledgement Service by Beacon ID protocol
+###########################################################################
 import numpy as np
 import matplotlib.pyplot as plt
 
-from auxiliar_plot import plot_heatmat_mgs_offset, plot_histogram_msg_offset
+from auxiliar_plot import (ALL_GAL_SATS, MAX_GAL_SATS, load_messages, message_type, message_type_colors, parse_input_file,
+                           reception_period, plot_heatmat_mgs_offset, plot_histogram_msg_offset)
 
-FILENAME = "./raw_data/sept100.json"
-#FILENAME = "./ENC25_DATA/ENC25_sar_3_months.json"
+in_file = parse_input_file("Transmission time of the SAR and EWSS messages within the minute")
+sar_messages, ewss_messages = load_messages(in_file)
+all_messages = sar_messages + ewss_messages
 
-MAX_GAL_SATS = 36
-ALL_GAL_SATS = np.arange(1, MAX_GAL_SATS+1)
+# {message type: {svid: [tow]}}
+tows_by_type: dict[str, dict[int, list]] = {}
 
-with open(FILENAME, 'r') as fd:
-    all_sar_json = json.load(fd)
+for message in all_messages:
+    svid = int(message['metadata']['svid'])
+    tow = message['metadata']['tow']
+    by_svid = tows_by_type.setdefault(message_type(message), {svid: [] for svid in ALL_GAL_SATS})
+    by_svid[svid].append(tow)
 
-short_spare_by_svid = {svid:[] for svid in ALL_GAL_SATS}
-short_orbitography_by_svid = {svid:[] for svid in ALL_GAL_SATS}
-short_rls_loc_by_svid = {svid:[] for svid in ALL_GAL_SATS}
-long_spare_by_svid = {svid:[] for svid in ALL_GAL_SATS}
+# Most frequent types first
+tows_by_type = dict(sorted(tows_by_type.items(), key=lambda item: -sum(len(tows) for tows in item[1].values())))
 
-for sar_message in all_sar_json:
+################################
+# Usage of the SAR/EWSS field by all the messages
 
-    # Some strange test messages, skip further processing if thats the case
-    if sar_message['beacon_id']['raw_value'][:5] == 'aaaaa':
-        continue
-    
-    svid = int(sar_message['metadata']['svid'])
-    tow = sar_message['metadata']['tow']
+plt.figure(figsize=(9,6))
+plt.title(f"SAR/EWSS messages {reception_period(all_messages)}")
+plt.xlabel("Transmission time of the first page of the message (s)")
+plt.ylabel("Number of messages")
+seconds = np.arange(1, 60, 2)
+bottom = np.zeros(len(seconds))
+colors = message_type_colors(tows_by_type)
+for name, by_svid in tows_by_type.items():
+    counts = np.bincount([tow % 60 for tows in by_svid.values() for tow in tows], minlength=60)[seconds]
+    plt.bar([str(second) for second in seconds], counts, bottom=bottom, label=name, color=colors[name])
+    bottom += counts
+plt.legend()
+plt.tight_layout()
 
-    if sar_message['rlm_id']['value'] == 'SHORT_RLM':
-        # Short RLM messages
-        if sar_message['message_code']['value'] == 'SPARE':
-            short_spare_by_svid[svid].append(tow)
-        else:
-            protocol = sar_message['beacon_id_parsing_subblock']['protocol_code']['value']
-            if protocol == 'RLS Location Protocol':
-                short_rls_loc_by_svid[svid].append(tow)
-            elif protocol == 'Orbitography Protocol':
-                short_orbitography_by_svid[svid].append(tow)
-            else:
-                print(f"Protocol not contemplated! {protocol}")
-    else:
-        # Long RLM messages
-        if sar_message['message_code']['value'] == 'SPARE':
-            long_spare_by_svid[svid].append(tow)
-        else:
-            print(f"Message code for Long RLM not spare! {sar_message['message_code']['value']}")
+################################
+# Each type of message
 
-plot_histogram_msg_offset(short_spare_by_svid,
-                          "Short RLM Spare - Transmission time offset within 2 subframes period")
-
-plot_histogram_msg_offset(short_rls_loc_by_svid,
-                          "RLS Location - Transmission time offset within 2 subframes period")
-
-plot_histogram_msg_offset(short_orbitography_by_svid,
-                          "Orbitography - Transmission time offset within 2 subframes period")
-
-plot_histogram_msg_offset(long_spare_by_svid,
-                          "Long RLM Spare - Transmission time offset within 2 subframes period")
-
-plot_heatmat_mgs_offset(short_spare_by_svid.values(),
-                        MAX_GAL_SATS,
-                        [str(svid) for svid in ALL_GAL_SATS],
-                        "SVID",
-                        "Short RLM Spare message trasmission time in 60 seconds modulus",
-                        "Caption: ",
-                        log_norm=True)
-
-plot_heatmat_mgs_offset(short_orbitography_by_svid.values(),
-                        MAX_GAL_SATS,
-                        [str(svid) for svid in ALL_GAL_SATS],
-                        "SVID",
-                        "Orbitography message trasmission time in 60 seconds modulus",
-                        "Caption: All satellites send the messages for the Orbitography protocol on the second 29 but SVID 11 and 12, which are also the oldest satellites",
-                        log_norm=True)
-
-plot_heatmat_mgs_offset(short_rls_loc_by_svid.values(), 
-                        MAX_GAL_SATS, 
-                        [str(svid) for svid in ALL_GAL_SATS],
-                        "SVID",
-                        "RLS Location message transmission time in 60 seconds modulus",
-                        "Caption: All satellites send the messages for the RLS protocol on the second 13 but SVID 11 and 12, which are also the oldest satellites",
-                        log_norm=True)
-
-plot_heatmat_mgs_offset(long_spare_by_svid.values(),
-                        MAX_GAL_SATS,
-                        [str(svid) for svid in ALL_GAL_SATS],
-                        "SVID",
-                        "Long RLM reception time in 60 seconds modulus",
-                        "Caption: ",
-                        log_norm=True)
+for name, by_svid in tows_by_type.items():
+    plot_histogram_msg_offset(by_svid, f"{name} - Transmission time offset within 2 subframes period")
+    plot_heatmat_mgs_offset(by_svid.values(),
+                            MAX_GAL_SATS,
+                            [str(svid) for svid in ALL_GAL_SATS],
+                            "SVID",
+                            f"{name} - Transmission time in 60 seconds modulus",
+                            f"Caption: rows normalised to the most frequent second of each satellite. {in_file}",
+                            log_norm=True)
 
 # Check if the reason for deviation in Orbitography is the transmission of a RLM Location in the same minute
 # Orb23_RLS = 0
@@ -96,7 +60,7 @@ plot_heatmat_mgs_offset(long_spare_by_svid.values(),
 # noOrb23_RLS = 0
 # noOrb23_noRLS = 0
 
-# for svid, orb_tows in short_orbitography_by_svid.items():
+# for svid, orb_tows in tows_by_type['Orbitography Protocol'].items():
 #     if svid in [11, 12]:
 #         continue
 
@@ -104,12 +68,12 @@ plot_heatmat_mgs_offset(long_spare_by_svid.values(),
 #         tow_mod60 = tow % 60
 #         tow_range = range(tow - tow_mod60, tow - tow_mod60 + 60)
 #         if tow_mod60 == 23:
-#             if any([1 for rls_tow in short_rls_loc_by_svid[svid] if rls_tow in tow_range]):
+#             if any([1 for rls_tow in tows_by_type['RLS Location Protocol'][svid] if rls_tow in tow_range]):
 #                 Orb23_RLS += 1
 #             else:
 #                 Orb23_noRLS += 1
 #         else:
-#             if any([1 for rls_tow in short_rls_loc_by_svid[svid] if rls_tow in tow_range]):
+#             if any([1 for rls_tow in tows_by_type['RLS Location Protocol'][svid] if rls_tow in tow_range]):
 #                 noOrb23_RLS += 1
 #             else:
 #                 noOrb23_noRLS += 1
